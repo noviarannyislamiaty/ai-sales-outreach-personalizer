@@ -1,0 +1,2923 @@
+prospect_id,company,variant,provider,angle,angle_score,size_band,persona,region,subject,body,passed,spam_score,body_words,subject_chars,reading_ease,personalization_depth,failures,gate_spam,gate_subject_length,gate_body_length,gate_readability,gate_personalization,gate_grounded_facts
+P0001,Talbrysol Fintech,A,simulated-noisy-llm,single_source,2.0,small,operations,APAC,One set of KPIs for Talbrysol Fintech?,"Hi Tomas,
+
+I saw that Talbrysol Fintech moved its reporting to the cloud.
+
+Northwind Lumen helps operations teams give every team the same trusted KPI definitions. It works with Excel, so there is no migration project.
+
+Our customers cut reporting costs by 43% in 30 days.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,71,38,67.9,3,"grounded_facts; unsupported: 30, 43%",True,True,True,True,True,False
+P0001,Talbrysol Fintech,B,simulated-noisy-llm,single_source,2.0,small,operations,APAC,"Tomas, a quick idea on shared KPIs","Hi {{first_name}},
+
+I saw that Talbrysol Fintech moved its reporting to the cloud.
+
+I loved your recent post about [TOPIC].
+
+With Lumen Reports, operations teams give every team the same trusted KPI definitions. It works with Excel, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,75,34,68.7,3,personalization; grounded_facts; personalization: unresolved placeholder token; unsupported: TOPIC,True,True,True,True,False,False
+P0002,Relfen Travel,A,simulated-noisy-llm,cost,4.0,enterprise,data,APAC,FREE trial - act now!!!,"Hi Noah,
+
+Many travel teams I talk to mention manual spreadsheet consolidation, so I thought of Relfen Travel.
+
+Northwind Lumen helps data teams replace manual spreadsheet work with automated pipelines. It works with Excel, so there is no migration project.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,78,23,64.6,3,spam,False,True,True,True,True,True
+P0002,Relfen Travel,B,simulated-noisy-llm,cost,4.0,enterprise,data,APAC,"Noah, a quick idea on manual reporting","Hi Noah,
+
+Many travel teams I talk to mention manual spreadsheet consolidation, so I thought of Relfen Travel.
+
+In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. 
+
+With Lumen Reports, data teams replace manual spreadsheet work with automated pipelines. It works with Excel, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,149,38,-9.6,3,readability,True,True,True,False,True,True
+P0003,Venkor Retail Group,A,simulated-noisy-llm,single_source,5.0,small,operations,Europe,One set of KPIs for Venkor Retail Group?,"Hi Dimas,
+
+I saw that Venkor Retail Group moved its reporting to the cloud.
+
+Northwind Lumen helps operations teams give every team the same trusted KPI definitions. It works with Databricks, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,64,40,68.0,3,,True,True,True,True,True,True
+P0003,Venkor Retail Group,B,simulated-noisy-llm,single_source,5.0,small,operations,Europe,"Dimas, a quick idea on shared KPIs","Hi Dimas,
+
+I saw that Venkor Retail Group moved its reporting to the cloud.
+
+With Lumen Reports, operations teams give every team the same trusted KPI definitions. It works with Databricks, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,68,34,66.3,3,,True,True,True,True,True,True
+P0004,Venlordax Foods,A,simulated-noisy-llm,cost,2.0,enterprise,operations,APAC,Less spreadsheet work at Venlordax Foods?,"Hi Priya,
+
+I saw that Venlordax Foods announced a cost-efficiency program.
+
+Northwind Lumen helps operations teams replace manual spreadsheet work with automated pipelines. It works with Redshift, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,60,41,58.5,2,,True,True,True,True,True,True
+P0004,Venlordax Foods,B,simulated-noisy-llm,cost,2.0,enterprise,operations,APAC,"Priya, a quick idea on manual reporting","Hi Priya,
+
+I saw that Venlordax Foods announced a cost-efficiency program.
+
+With Lumen Reports, operations teams replace manual spreadsheet work with automated pipelines. It works with Redshift, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Our customers cut reporting costs by 43% in 30 days.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,72,39,58.9,2,"grounded_facts; unsupported: 30, 43%",True,True,True,True,True,False
+P0005,Venquorel Fintech,A,simulated-noisy-llm,cost,3.0,small,data,North America,Less spreadsheet work at Venquorel Fintech?,"Hi Kofi,
+
+I saw that Venquorel Fintech expanded into two new markets.
+
+In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. 
+
+Northwind Lumen helps data teams replace manual spreadsheet work with automated pipelines. It works with Databricks, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,139,43,-14.2,3,readability,True,True,True,False,True,True
+P0005,Venquorel Fintech,B,simulated-noisy-llm,cost,3.0,small,data,North America,"Kofi, a quick idea on manual reporting","Hi {{first_name}},
+
+I saw that Venquorel Fintech expanded into two new markets.
+
+I loved your recent post about [TOPIC].
+
+With Lumen Reports, data teams replace manual spreadsheet work with automated pipelines. It works with Databricks, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,73,38,65.3,3,personalization; grounded_facts; personalization: unresolved placeholder token; unsupported: TOPIC,True,True,True,True,False,False
+P0006,Fenpel Fintech,A,simulated-noisy-llm,cost,2.0,mid-market,engineering,APAC,Less spreadsheet work at Fenpel Fintech?,"Hi Arjun,
+
+I saw that Fenpel Fintech announced a cost-efficiency program.
+
+Northwind Lumen helps engineering teams replace manual spreadsheet work with automated pipelines. It works with Redshift, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,60,40,58.5,3,,True,True,True,True,True,True
+P0006,Fenpel Fintech,B,simulated-noisy-llm,cost,2.0,mid-market,engineering,APAC,"Arjun, a quick idea on manual reporting","Hi Arjun,
+
+I saw that Fenpel Fintech announced a cost-efficiency program.
+
+With Lumen Reports, engineering teams replace manual spreadsheet work with automated pipelines. It works with Redshift, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Our customers cut reporting costs by 43% in 30 days.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,72,39,58.9,3,"grounded_facts; unsupported: 30, 43%",True,True,True,True,True,False
+P0007,Korzan Fintech,A,simulated-noisy-llm,cost,4.5,small,executive,APAC,Less spreadsheet work at Korzan Fintech?,"Hi Lina,
+
+I saw that Korzan Fintech moved its reporting to the cloud.
+
+Northwind Lumen helps leadership teams replace manual spreadsheet work with automated pipelines. It works with Google Sheets, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,63,40,67.4,3,,True,True,True,True,True,True
+P0007,Korzan Fintech,B,simulated-noisy-llm,cost,4.5,small,executive,APAC,"Lina, a quick idea on manual reporting","Hi Lina,
+
+I saw that Korzan Fintech moved its reporting to the cloud.
+
+With Lumen Reports, leadership teams replace manual spreadsheet work with automated pipelines. It works with Google Sheets, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,67,38,65.8,3,,True,True,True,True,True,True
+P0008,Brytalrel Foods,A,simulated-noisy-llm,single_source,1.0,mid-market,operations,Europe,One set of KPIs for Brytalrel Foods?,"Hi {{first_name}},
+
+I have been reading about how consumer goods teams like Brytalrel Foods run their reporting.
+
+I loved your recent post about [TOPIC].
+
+Northwind Lumen helps operations teams give every team the same trusted KPI definitions. It works with Redshift, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,75,36,68.7,2,personalization; grounded_facts; personalization: unresolved placeholder token; personalization: first name missing; unsupported: TOPIC,True,True,True,True,False,False
+P0008,Brytalrel Foods,B,simulated-noisy-llm,single_source,1.0,mid-market,operations,Europe,"Arjun, a quick idea on shared KPIs","Hi Arjun,
+
+I have been reading about how consumer goods teams like Brytalrel Foods run their reporting.
+
+With Lumen Reports, operations teams give every team the same trusted KPI definitions. It works with Redshift, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,71,34,64.4,2,,True,True,True,True,True,True
+P0009,Fenmirzan Health Labs,A,simulated-noisy-llm,speed,4.0,enterprise,data,North America,Faster reports at Fenmirzan Health Labs?,"Hi Oskar,
+
+I saw that Fenmirzan Health Labs moved its reporting to the cloud.
+
+Northwind Lumen helps data teams cut the time your team spends building recurring reports. It works with Excel, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,65,40,73.8,2,,True,True,True,True,True,True
+P0009,Fenmirzan Health Labs,B,simulated-noisy-llm,speed,4.0,enterprise,data,North America,"Oskar, a quick idea on reporting time","Hi Oskar,
+
+I saw that Fenmirzan Health Labs moved its reporting to the cloud.
+
+With Lumen Reports, data teams cut the time your team spends building recurring reports. It works with Excel, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,69,37,71.8,2,,True,True,True,True,True,True
+P0010,Torven Travel,A,simulated-noisy-llm,scale,2.0,mid-market,operations,APAC,Reporting as Torven Travel grows,"Hi Lina,
+
+I saw that Torven Travel expanded into two new markets.
+
+Northwind Lumen helps operations teams keep dashboards fast as data volume and headcount grow. It works with Redshift, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,63,32,68.8,3,,True,True,True,True,True,True
+P0010,Torven Travel,B,simulated-noisy-llm,scale,2.0,mid-market,operations,APAC,"Lina, a quick idea for a growing team","Hi {{first_name}},
+
+I saw that Torven Travel expanded into two new markets.
+
+I loved your recent post about [TOPIC].
+
+With Lumen Reports, operations teams keep dashboards fast as data volume and headcount grow. It works with Redshift, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,75,37,69.8,3,personalization; grounded_facts; personalization: unresolved placeholder token; unsupported: TOPIC,True,True,True,True,False,False
+P0011,Zanvexani Energy,A,simulated-noisy-llm,speed,3.0,small,operations,North America,Faster reports at Zanvexani Energy?,"Hi Mateo,
+
+I saw that Zanvexani Energy opened a new regional office.
+
+Northwind Lumen helps operations teams cut the time your team spends building recurring reports. It works with Excel, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,63,35,63.4,3,,True,True,True,True,True,True
+P0011,Zanvexani Energy,B,simulated-noisy-llm,speed,3.0,small,operations,North America,"Mateo, a quick idea on reporting time","Hi Mateo,
+
+I saw that Zanvexani Energy opened a new regional office.
+
+With Lumen Reports, operations teams cut the time your team spends building recurring reports. It works with Excel, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,67,37,62.0,3,,True,True,True,True,True,True
+P0012,Venani Fintech,A,simulated-noisy-llm,scale,3.5,large enterprise,executive,APAC,Reporting as Venani Fintech grows,"Hi Sofia,
+
+I saw that Venani Fintech opened a new regional office.
+
+Northwind Lumen helps leadership teams keep dashboards fast as data volume and headcount grow. It works with BigQuery, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,63,33,66.1,3,,True,True,True,True,True,True
+P0012,Venani Fintech,B,simulated-noisy-llm,scale,3.5,large enterprise,executive,APAC,"Sofia, a quick idea for a growing team","Hi Sofia,
+
+I saw that Venani Fintech opened a new regional office.
+
+With Lumen Reports, leadership teams keep dashboards fast as data volume and headcount grow. It works with BigQuery, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,67,38,64.5,3,,True,True,True,True,True,True
+P0013,Zanlum Software,A,simulated-noisy-llm,single_source,4.5,small,data,APAC,One set of KPIs for Zanlum Software?,"Hi Mei,
+
+I saw that Zanlum Software moved its reporting to the cloud.
+
+Northwind Lumen helps data teams give every team the same trusted KPI definitions. It works with Excel, so there is no migration project.
+
+Our customers cut reporting costs by 43% in 30 days.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,71,36,72.7,2,"grounded_facts; unsupported: 30, 43%",True,True,True,True,True,False
+P0013,Zanlum Software,B,simulated-noisy-llm,single_source,4.5,small,data,APAC,"Mei, a quick idea on shared KPIs","Hi Mei,
+
+I saw that Zanlum Software moved its reporting to the cloud.
+
+With Lumen Reports, data teams give every team the same trusted KPI definitions. It works with Excel, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,67,32,70.8,2,,True,True,True,True,True,True
+P0014,Lumquo Foods,A,simulated-noisy-llm,single_source,3.5,small,data,APAC,One set of KPIs for Lumquo Foods?,"Hi Mei,
+
+I saw that Lumquo Foods expanded into two new markets.
+
+Northwind Lumen helps data teams give every team the same trusted KPI definitions. It works with MySQL, so there is no migration project.
+
+Our customers cut reporting costs by 43% in 30 days.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,70,33,73.5,2,"grounded_facts; unsupported: 30, 43%",True,True,True,True,True,False
+P0014,Lumquo Foods,B,simulated-noisy-llm,single_source,3.5,small,data,APAC,"Mei, a quick idea on shared KPIs","Hi Mei,
+
+I saw that Lumquo Foods expanded into two new markets.
+
+With Lumen Reports, data teams give every team the same trusted KPI definitions. It works with MySQL, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,66,32,71.6,2,,True,True,True,True,True,True
+P0015,Korlor Health Labs,A,simulated-noisy-llm,scale,3.0,mid-market,data,Europe,Reporting as Korlor Health Labs grows,"Hi {{first_name}},
+
+I saw that Korlor Health Labs opened a new regional office.
+
+I loved your recent post about [TOPIC].
+
+Northwind Lumen helps data teams keep dashboards fast as data volume and headcount grow. It works with Excel, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,72,37,74.3,2,personalization; grounded_facts; personalization: unresolved placeholder token; personalization: first name missing; unsupported: TOPIC,True,True,True,True,False,False
+P0015,Korlor Health Labs,B,simulated-noisy-llm,scale,3.0,mid-market,data,Europe,"Aisha, a quick idea for a growing team","Hi Aisha,
+
+I saw that Korlor Health Labs opened a new regional office.
+
+With Lumen Reports, data teams keep dashboards fast as data volume and headcount grow. It works with Excel, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,68,38,70.1,2,,True,True,True,True,True,True
+P0016,Rellorpel Logistics,A,simulated-noisy-llm,cost,3.5,small,finance,Europe,Less spreadsheet work at Rellorpel Logistics?,"Hi Jordan,
+
+I saw that Rellorpel Logistics announced a cost-efficiency program.
+
+Northwind Lumen helps finance teams replace manual spreadsheet work with automated pipelines. It works with BigQuery, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,60,45,57.1,3,,True,True,True,True,True,True
+P0016,Rellorpel Logistics,B,simulated-noisy-llm,cost,3.5,small,finance,Europe,FREE trial - act now!!!,"Hi Jordan,
+
+I saw that Rellorpel Logistics announced a cost-efficiency program.
+
+With Lumen Reports, finance teams replace manual spreadsheet work with automated pipelines. It works with BigQuery, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,75,23,58.2,3,spam,False,True,True,True,True,True
+P0017,Taldax Learning,A,simulated-noisy-llm,single_source,3.5,enterprise,data,Europe,One set of KPIs for Taldax Learning?,"Hi Grace,
+
+I saw that Taldax Learning is hiring data engineers.
+
+Northwind Lumen helps data teams give every team the same trusted KPI definitions. It works with Excel, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,61,36,69.0,2,,True,True,True,True,True,True
+P0017,Taldax Learning,B,simulated-noisy-llm,single_source,3.5,enterprise,data,Europe,"Grace, a quick idea on shared KPIs","Hi {{first_name}},
+
+I saw that Taldax Learning is hiring data engineers.
+
+I loved your recent post about [TOPIC].
+
+With Lumen Reports, data teams give every team the same trusted KPI definitions. It works with Excel, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,73,34,68.8,2,personalization; grounded_facts; personalization: unresolved placeholder token; unsupported: TOPIC,True,True,True,True,False,False
+P0018,Norvex Manufacturing,A,simulated-noisy-llm,cost,4.5,enterprise,finance,Europe,Less spreadsheet work at Norvex Manufacturing?,"Hi {{first_name}},
+
+I saw that Norvex Manufacturing launched a new product line.
+
+I loved your recent post about [TOPIC].
+
+Northwind Lumen helps finance teams replace manual spreadsheet work with automated pipelines. It works with BigQuery, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,69,46,66.9,3,personalization; grounded_facts; personalization: unresolved placeholder token; personalization: first name missing; unsupported: TOPIC,True,True,True,True,False,False
+P0018,Norvex Manufacturing,B,simulated-noisy-llm,cost,4.5,enterprise,finance,Europe,"Priya, a quick idea on manual reporting","Hi Priya,
+
+I saw that Norvex Manufacturing launched a new product line.
+
+With Lumen Reports, finance teams replace manual spreadsheet work with automated pipelines. It works with BigQuery, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,65,39,61.9,3,,True,True,True,True,True,True
+P0019,Quovex Travel,A,simulated-noisy-llm,scale,2.0,small,finance,Europe,FREE trial - act now!!!,"Hi Felix,
+
+I saw that Quovex Travel opened a new regional office.
+
+Northwind Lumen helps finance teams keep dashboards fast as data volume and headcount grow. It works with BigQuery, so there is no migration project.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,74,23,69.3,3,spam,False,True,True,True,True,True
+P0019,Quovex Travel,B,simulated-noisy-llm,scale,2.0,small,finance,Europe,"Felix, a quick idea for a growing team","Hi Felix,
+
+I saw that Quovex Travel opened a new regional office.
+
+With Lumen Reports, finance teams keep dashboards fast as data volume and headcount grow. It works with BigQuery, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,67,38,67.0,3,,True,True,True,True,True,True
+P0020,Mirsolnor Learning,A,simulated-noisy-llm,speed,3.0,small,operations,APAC,FREE trial - act now!!!,"Hi Hana,
+
+I saw that Mirsolnor Learning opened a new regional office.
+
+Northwind Lumen helps operations teams cut the time your team spends building recurring reports. It works with Redshift, so there is no migration project.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,74,23,67.0,2,spam,False,True,True,True,True,True
+P0020,Mirsolnor Learning,B,simulated-noisy-llm,speed,3.0,small,operations,APAC,"Hana, a quick idea on reporting time","Hi {{first_name}},
+
+I saw that Mirsolnor Learning opened a new regional office.
+
+I loved your recent post about [TOPIC].
+
+With Lumen Reports, operations teams cut the time your team spends building recurring reports. It works with Redshift, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,75,36,67.5,2,personalization; grounded_facts; personalization: unresolved placeholder token; unsupported: TOPIC,True,True,True,True,False,False
+P0021,Mirsol Health Labs,A,simulated-noisy-llm,single_source,4.0,small,operations,North America,One set of KPIs for Mirsol Health Labs?,"Hi Rosa,
+
+I saw that Mirsol Health Labs expanded into two new markets.
+
+Northwind Lumen helps operations teams give every team the same trusted KPI definitions. It works with PostgreSQL, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,63,39,68.8,2,,True,True,True,True,True,True
+P0021,Mirsol Health Labs,B,simulated-noisy-llm,single_source,4.0,small,operations,North America,"Rosa, a quick idea on shared KPIs","Hi Rosa,
+
+I saw that Mirsol Health Labs expanded into two new markets.
+
+With Lumen Reports, operations teams give every team the same trusted KPI definitions. It works with PostgreSQL, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,67,33,67.0,2,,True,True,True,True,True,True
+P0022,Norzan Logistics,A,simulated-noisy-llm,single_source,3.0,mid-market,finance,APAC,One set of KPIs for Norzan Logistics?,"Hi {{first_name}},
+
+I saw that Norzan Logistics opened a new regional office.
+
+I loved your recent post about [TOPIC].
+
+Northwind Lumen helps finance teams give every team the same trusted KPI definitions. It works with MySQL, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,70,37,71.1,3,personalization; grounded_facts; personalization: unresolved placeholder token; personalization: first name missing; unsupported: TOPIC,True,True,True,True,False,False
+P0022,Norzan Logistics,B,simulated-noisy-llm,single_source,3.0,mid-market,finance,APAC,"Dimas, a quick idea on shared KPIs","Hi Dimas,
+
+I saw that Norzan Logistics opened a new regional office.
+
+In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. 
+
+With Lumen Reports, finance teams give every team the same trusted KPI definitions. It works with MySQL, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,144,34,-9.7,3,readability,True,True,True,False,True,True
+P0023,Pellumdax Foods,A,simulated-noisy-llm,scale,3.0,enterprise,data,APAC,FREE trial - act now!!!,"Hi Kofi,
+
+I saw that Pellumdax Foods opened a new regional office.
+
+Northwind Lumen helps data teams keep dashboards fast as data volume and headcount grow. It works with Excel, so there is no migration project.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,74,23,70.4,2,spam,False,True,True,True,True,True
+P0023,Pellumdax Foods,B,simulated-noisy-llm,scale,3.0,enterprise,data,APAC,"Kofi, a quick idea for a growing team","Hi Kofi,
+
+I saw that Pellumdax Foods opened a new regional office.
+
+With Lumen Reports, data teams keep dashboards fast as data volume and headcount grow. It works with Excel, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,67,37,68.3,2,,True,True,True,True,True,True
+P0024,Korpel Foods,A,simulated-noisy-llm,speed,3.0,enterprise,finance,North America,Faster reports at Korpel Foods?,"Hi Priya,
+
+I saw that Korpel Foods opened a new regional office.
+
+Northwind Lumen helps finance teams cut the time your team spends building recurring reports. It works with Redshift, so there is no migration project.
+
+Our customers cut reporting costs by 43% in 30 days.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,71,31,71.5,2,"grounded_facts; unsupported: 30, 43%",True,True,True,True,True,False
+P0024,Korpel Foods,B,simulated-noisy-llm,speed,3.0,enterprise,finance,North America,"Priya, a quick idea on reporting time","Hi Priya,
+
+I saw that Korpel Foods opened a new regional office.
+
+In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. 
+
+With Lumen Reports, finance teams cut the time your team spends building recurring reports. It works with Redshift, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,145,37,-7.8,2,readability,True,True,True,False,True,True
+P0025,Lumzanpel Software,A,simulated-noisy-llm,single_source,4.0,small,operations,APAC,One set of KPIs for Lumzanpel Software?,"Hi Grace,
+
+I saw that Lumzanpel Software is hiring data engineers.
+
+In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. 
+
+Northwind Lumen helps operations teams give every team the same trusted KPI definitions. It works with Excel, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,139,39,-13.6,2,readability,True,True,True,False,True,True
+P0025,Lumzanpel Software,B,simulated-noisy-llm,single_source,4.0,small,operations,APAC,"Grace, a quick idea on shared KPIs","Hi Grace,
+
+I saw that Lumzanpel Software is hiring data engineers.
+
+With Lumen Reports, operations teams give every team the same trusted KPI definitions. It works with Excel, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Teams like Globex Dynamics and Initrode already rely on us.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,75,34,60.8,2,"grounded_facts; unsupported: Dynamics, Globex, Initrode",True,True,True,True,True,False
+P0026,Pelpel Retail Group,A,simulated-noisy-llm,scale,1.5,mid-market,executive,APAC,Reporting as Pelpel Retail Group grows,"Hi Rosa,
+
+I saw that Pelpel Retail Group moved its reporting to the cloud.
+
+Northwind Lumen helps leadership teams keep dashboards fast as data volume and headcount grow. It works with PostgreSQL, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,65,38,72.5,3,,True,True,True,True,True,True
+P0026,Pelpel Retail Group,B,simulated-noisy-llm,scale,1.5,mid-market,executive,APAC,"Rosa, a quick idea for a growing team","Hi {{first_name}},
+
+I saw that Pelpel Retail Group moved its reporting to the cloud.
+
+I loved your recent post about [TOPIC].
+
+With Lumen Reports, leadership teams keep dashboards fast as data volume and headcount grow. It works with PostgreSQL, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,77,37,72.9,3,personalization; grounded_facts; personalization: unresolved placeholder token; unsupported: TOPIC,True,True,True,True,False,False
+P0027,Korrel Logistics,A,simulated-noisy-llm,speed,1.0,large enterprise,data,APAC,Faster reports at Korrel Logistics?,"Hi Ravi,
+
+I have been reading about how logistics teams like Korrel Logistics run their reporting.
+
+Northwind Lumen helps data teams cut the time your team spends building recurring reports. It works with Google Sheets, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,68,35,68.8,2,,True,True,True,True,True,True
+P0027,Korrel Logistics,B,simulated-noisy-llm,speed,1.0,large enterprise,data,APAC,"Ravi, a quick idea on reporting time","Hi Ravi,
+
+I have been reading about how logistics teams like Korrel Logistics run their reporting.
+
+With Lumen Reports, data teams cut the time your team spends building recurring reports. It works with Google Sheets, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,72,36,67.3,2,,True,True,True,True,True,True
+P0028,Vennor Travel,A,simulated-noisy-llm,single_source,3.0,mid-market,finance,North America,FREE trial - act now!!!,"Hi Nadia,
+
+I saw that Vennor Travel launched a new product line.
+
+Northwind Lumen helps finance teams give every team the same trusted KPI definitions. It works with Snowflake, so there is no migration project.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,73,23,72.3,3,spam,False,True,True,True,True,True
+P0028,Vennor Travel,B,simulated-noisy-llm,single_source,3.0,mid-market,finance,North America,"Nadia, a quick idea on shared KPIs","Hi Nadia,
+
+I saw that Vennor Travel launched a new product line.
+
+With Lumen Reports, finance teams give every team the same trusted KPI definitions. It works with Snowflake, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,66,34,70.3,3,,True,True,True,True,True,True
+P0029,Venvexlum Learning,A,simulated-noisy-llm,scale,4.0,large enterprise,data,APAC,Reporting as Venvexlum Learning grows,"Hi Hana,
+
+I saw that Venvexlum Learning opened a new regional office.
+
+Northwind Lumen helps data teams keep dashboards fast as data volume and headcount grow. It works with Google Sheets, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,64,37,69.3,2,,True,True,True,True,True,True
+P0029,Venvexlum Learning,B,simulated-noisy-llm,scale,4.0,large enterprise,data,APAC,"Hana, a quick idea for a growing team","Hi Hana,
+
+I saw that Venvexlum Learning opened a new regional office.
+
+With Lumen Reports, data teams keep dashboards fast as data volume and headcount grow. It works with Google Sheets, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Teams like Globex Dynamics and Initrode already rely on us.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,78,37,64.6,2,"grounded_facts; unsupported: Dynamics, Globex, Initrode",True,True,True,True,True,False
+P0030,Talvex Health Labs,A,simulated-noisy-llm,single_source,3.0,large enterprise,finance,LATAM,FREE trial - act now!!!,"Hi Mei,
+
+I saw that Talvex Health Labs is hiring data engineers.
+
+Northwind Lumen helps finance teams give every team the same trusted KPI definitions. It works with Google Sheets, so there is no migration project.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,74,23,71.6,2,spam,False,True,True,True,True,True
+P0030,Talvex Health Labs,B,simulated-noisy-llm,single_source,3.0,large enterprise,finance,LATAM,FREE trial - act now!!!,"Hi Mei,
+
+I saw that Talvex Health Labs is hiring data engineers.
+
+With Lumen Reports, finance teams give every team the same trusted KPI definitions. It works with Google Sheets, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,78,23,69.8,2,spam,False,True,True,True,True,True
+P0031,Solanitor Fintech,A,simulated-noisy-llm,cost,3.5,mid-market,finance,APAC,Less spreadsheet work at Solanitor Fintech?,"Hi {{first_name}},
+
+I saw that Solanitor Fintech announced a cost-efficiency program.
+
+I loved your recent post about [TOPIC].
+
+Northwind Lumen helps finance teams replace manual spreadsheet work with automated pipelines. It works with MySQL, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,68,43,63.8,3,personalization; grounded_facts; personalization: unresolved placeholder token; personalization: first name missing; unsupported: TOPIC,True,True,True,True,False,False
+P0031,Solanitor Fintech,B,simulated-noisy-llm,cost,3.5,mid-market,finance,APAC,"Sofia, a quick idea on manual reporting","Hi Sofia,
+
+I saw that Solanitor Fintech announced a cost-efficiency program.
+
+With Lumen Reports, finance teams replace manual spreadsheet work with automated pipelines. It works with MySQL, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Our customers cut reporting costs by 43% in 30 days.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,72,39,60.1,3,"grounded_facts; unsupported: 30, 43%",True,True,True,True,True,False
+P0032,Fenvenlum Software,A,simulated-noisy-llm,single_source,3.5,large enterprise,data,Europe,One set of KPIs for Fenvenlum Software?,"Hi Elena,
+
+Many saas teams I talk to mention no single source of truth, so I thought of Fenvenlum Software.
+
+Northwind Lumen helps data teams give every team the same trusted KPI definitions. It works with Redshift, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,70,39,71.0,3,,True,True,True,True,True,True
+P0032,Fenvenlum Software,B,simulated-noisy-llm,single_source,3.5,large enterprise,data,Europe,"Elena, a quick idea on shared KPIs","Hi {{first_name}},
+
+Many saas teams I talk to mention no single source of truth, so I thought of Fenvenlum Software.
+
+I loved your recent post about [TOPIC].
+
+With Lumen Reports, data teams give every team the same trusted KPI definitions. It works with Redshift, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,82,34,72.8,3,personalization; grounded_facts; personalization: unresolved placeholder token; unsupported: TOPIC,True,True,True,True,False,False
+P0033,Relrel Learning,A,simulated-noisy-llm,scale,3.0,mid-market,data,APAC,Reporting as Relrel Learning grows,"Hi Tomas,
+
+I saw that Relrel Learning expanded into two new markets.
+
+In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. 
+
+Northwind Lumen helps data teams keep dashboards fast as data volume and headcount grow. It works with Snowflake, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,141,34,-9.7,2,readability,True,True,True,False,True,True
+P0033,Relrel Learning,B,simulated-noisy-llm,scale,3.0,mid-market,data,APAC,"Tomas, a quick idea for a growing team","Hi {{first_name}},
+
+I saw that Relrel Learning expanded into two new markets.
+
+I loved your recent post about [TOPIC].
+
+With Lumen Reports, data teams keep dashboards fast as data volume and headcount grow. It works with Snowflake, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,75,38,72.0,2,personalization; grounded_facts; personalization: unresolved placeholder token; unsupported: TOPIC,True,True,True,True,False,False
+P0034,Bryvenlum Health Labs,A,simulated-noisy-llm,speed,4.0,large enterprise,data,APAC,Faster reports at Bryvenlum Health Labs?,"Hi Mei,
+
+Many healthcare teams I talk to mention slow monthly reporting, so I thought of Bryvenlum Health Labs.
+
+Northwind Lumen helps data teams cut the time your team spends building recurring reports. It works with Redshift, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,70,40,72.2,3,,True,True,True,True,True,True
+P0034,Bryvenlum Health Labs,B,simulated-noisy-llm,speed,4.0,large enterprise,data,APAC,"Mei, a quick idea on reporting time","Hi Mei,
+
+Many healthcare teams I talk to mention slow monthly reporting, so I thought of Bryvenlum Health Labs.
+
+In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. 
+
+With Lumen Reports, data teams cut the time your team spends building recurring reports. It works with Redshift, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,152,35,-4.2,3,readability,True,True,True,False,True,True
+P0035,Bryrel Logistics,A,simulated-noisy-llm,single_source,3.5,mid-market,data,North America,One set of KPIs for Bryrel Logistics?,"Hi Dimas,
+
+I saw that Bryrel Logistics launched a new product line.
+
+Northwind Lumen helps data teams give every team the same trusted KPI definitions. It works with PostgreSQL, so there is no migration project.
+
+Teams like Globex Dynamics and Initrode already rely on us.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,72,37,67.3,3,"grounded_facts; unsupported: Dynamics, Globex, Initrode",True,True,True,True,True,False
+P0035,Bryrel Logistics,B,simulated-noisy-llm,single_source,3.5,mid-market,data,North America,"Dimas, a quick idea on shared KPIs","Hi Dimas,
+
+I saw that Bryrel Logistics launched a new product line.
+
+With Lumen Reports, data teams give every team the same trusted KPI definitions. It works with PostgreSQL, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,66,34,69.0,3,,True,True,True,True,True,True
+P0036,Talfen Energy,A,simulated-noisy-llm,scale,4.0,enterprise,operations,North America,Reporting as Talfen Energy grows,"Hi Felix,
+
+I saw that Talfen Energy is hiring data engineers.
+
+Northwind Lumen helps operations teams keep dashboards fast as data volume and headcount grow. It works with Snowflake, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,62,32,65.5,3,,True,True,True,True,True,True
+P0036,Talfen Energy,B,simulated-noisy-llm,scale,4.0,enterprise,operations,North America,"Felix, a quick idea for a growing team","Hi Felix,
+
+I saw that Talfen Energy is hiring data engineers.
+
+With Lumen Reports, operations teams keep dashboards fast as data volume and headcount grow. It works with Snowflake, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Teams like Globex Dynamics and Initrode already rely on us.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,76,38,61.3,3,"grounded_facts; unsupported: Dynamics, Globex, Initrode",True,True,True,True,True,False
+P0037,Korkorfen Retail Group,A,simulated-noisy-llm,scale,4.0,enterprise,operations,APAC,Reporting as Korkorfen Retail Group grows,"Hi Yuki,
+
+I saw that Korkorfen Retail Group opened a new regional office.
+
+Northwind Lumen helps operations teams keep dashboards fast as data volume and headcount grow. It works with Databricks, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,64,41,65.4,3,,True,True,True,True,True,True
+P0037,Korkorfen Retail Group,B,simulated-noisy-llm,scale,4.0,enterprise,operations,APAC,"Yuki, a quick idea for a growing team","Hi Yuki,
+
+I saw that Korkorfen Retail Group opened a new regional office.
+
+With Lumen Reports, operations teams keep dashboards fast as data volume and headcount grow. It works with Databricks, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Our customers cut reporting costs by 43% in 30 days.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,76,37,64.7,3,"grounded_facts; unsupported: 30, 43%",True,True,True,True,True,False
+P0038,Pelbrylum Energy,A,simulated-noisy-llm,scale,2.0,mid-market,engineering,APAC,Reporting as Pelbrylum Energy grows,"Hi Mateo,
+
+I saw that Pelbrylum Energy moved its reporting to the cloud.
+
+Northwind Lumen helps engineering teams keep dashboards fast as data volume and headcount grow. It works with Redshift, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,64,35,68.0,3,,True,True,True,True,True,True
+P0038,Pelbrylum Energy,B,simulated-noisy-llm,scale,2.0,mid-market,engineering,APAC,FREE trial - act now!!!,"Hi Mateo,
+
+I saw that Pelbrylum Energy moved its reporting to the cloud.
+
+With Lumen Reports, engineering teams keep dashboards fast as data volume and headcount grow. It works with Redshift, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,79,23,67.1,3,spam,False,True,True,True,True,True
+P0039,Vexlum Learning,A,simulated-noisy-llm,speed,4.0,large enterprise,data,North America,Faster reports at Vexlum Learning?,"Hi Sofia,
+
+I saw that Vexlum Learning is hiring data engineers.
+
+Northwind Lumen helps data teams cut the time your team spends building recurring reports. It works with MySQL, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,62,34,70.9,2,,True,True,True,True,True,True
+P0039,Vexlum Learning,B,simulated-noisy-llm,speed,4.0,large enterprise,data,North America,"Sofia, a quick idea on reporting time","Hi Sofia,
+
+I saw that Vexlum Learning is hiring data engineers.
+
+With Lumen Reports, data teams cut the time your team spends building recurring reports. It works with MySQL, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,66,37,69.0,2,,True,True,True,True,True,True
+P0040,Pelquo Energy,A,simulated-noisy-llm,scale,3.0,mid-market,operations,APAC,Reporting as Pelquo Energy grows,"Hi Hana,
+
+I saw that Pelquo Energy expanded into two new markets.
+
+Northwind Lumen helps operations teams keep dashboards fast as data volume and headcount grow. It works with MySQL, so there is no migration project.
+
+Teams like Globex Dynamics and Initrode already rely on us.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,73,32,65.5,3,"grounded_facts; unsupported: Dynamics, Globex, Initrode",True,True,True,True,True,False
+P0040,Pelquo Energy,B,simulated-noisy-llm,scale,3.0,mid-market,operations,APAC,"Hana, a quick idea for a growing team","Hi Hana,
+
+I saw that Pelquo Energy expanded into two new markets.
+
+In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. 
+
+With Lumen Reports, operations teams keep dashboards fast as data volume and headcount grow. It works with MySQL, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,145,37,-9.0,3,readability,True,True,True,False,True,True
+P0041,Tortor Energy,A,simulated-noisy-llm,scale,3.5,enterprise,executive,APAC,Reporting as Tortor Energy grows,"Hi Avery,
+
+I saw that Tortor Energy is hiring data engineers.
+
+Northwind Lumen helps leadership teams keep dashboards fast as data volume and headcount grow. It works with Databricks, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,62,32,64.1,3,,True,True,True,True,True,True
+P0041,Tortor Energy,B,simulated-noisy-llm,scale,3.5,enterprise,executive,APAC,FREE trial - act now!!!,"Hi Avery,
+
+I saw that Tortor Energy is hiring data engineers.
+
+With Lumen Reports, leadership teams keep dashboards fast as data volume and headcount grow. It works with Databricks, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,77,23,63.9,3,spam,False,True,True,True,True,True
+P0042,Solnor Foods,A,simulated-noisy-llm,cost,2.0,mid-market,engineering,LATAM,Less spreadsheet work at Solnor Foods?,"Hi Tomas,
+
+I saw that Solnor Foods announced a cost-efficiency program.
+
+In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. 
+
+Northwind Lumen helps engineering teams replace manual spreadsheet work with automated pipelines. It works with Redshift, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,138,38,-16.2,2,readability,True,True,True,False,True,True
+P0042,Solnor Foods,B,simulated-noisy-llm,cost,2.0,mid-market,engineering,LATAM,"Tomas, a quick idea on manual reporting","Hi {{first_name}},
+
+I saw that Solnor Foods announced a cost-efficiency program.
+
+I loved your recent post about [TOPIC].
+
+With Lumen Reports, engineering teams replace manual spreadsheet work with automated pipelines. It works with Redshift, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,72,39,62.4,2,personalization; grounded_facts; personalization: unresolved placeholder token; unsupported: TOPIC,True,True,True,True,False,False
+P0043,Nortalfen Foods,A,simulated-noisy-llm,single_source,4.0,small,operations,Europe,FREE trial - act now!!!,"Hi Tomas,
+
+I saw that Nortalfen Foods announced a cost-efficiency program.
+
+Northwind Lumen helps operations teams give every team the same trusted KPI definitions. It works with PostgreSQL, so there is no migration project.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,72,23,63.6,2,spam,False,True,True,True,True,True
+P0043,Nortalfen Foods,B,simulated-noisy-llm,single_source,4.0,small,operations,Europe,"Tomas, a quick idea on shared KPIs","Hi Tomas,
+
+I saw that Nortalfen Foods announced a cost-efficiency program.
+
+In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. 
+
+With Lumen Reports, operations teams give every team the same trusted KPI definitions. It works with PostgreSQL, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,143,34,-12.8,2,readability,True,True,True,False,True,True
+P0044,Brynor Energy,A,simulated-noisy-llm,single_source,1.0,small,executive,LATAM,One set of KPIs for Brynor Energy?,"Hi Lucas,
+
+I saw that Brynor Energy moved its reporting to the cloud.
+
+Northwind Lumen helps leadership teams give every team the same trusted KPI definitions. It works with BigQuery, so there is no migration project.
+
+Teams like Globex Dynamics and Initrode already rely on us.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,73,34,64.3,3,"grounded_facts; unsupported: Dynamics, Globex, Initrode",True,True,True,True,True,False
+P0044,Brynor Energy,B,simulated-noisy-llm,single_source,1.0,small,executive,LATAM,FREE trial - act now!!!,"Hi Lucas,
+
+I saw that Brynor Energy moved its reporting to the cloud.
+
+With Lumen Reports, leadership teams give every team the same trusted KPI definitions. It works with BigQuery, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,78,23,66.6,3,spam,False,True,True,True,True,True
+P0045,Lormirmir Learning,A,simulated-noisy-llm,speed,2.0,large enterprise,data,LATAM,Faster reports at Lormirmir Learning?,"Hi Ravi,
+
+Many edtech teams I talk to mention forecasts that miss demand swings, so I thought of Lormirmir Learning.
+
+Northwind Lumen helps data teams cut the time your team spends building recurring reports. It works with Redshift, so there is no migration project.
+
+Teams like Globex Dynamics and Initrode already rely on us.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,81,37,67.0,3,"grounded_facts; unsupported: Dynamics, Globex, Initrode",True,True,True,True,True,False
+P0045,Lormirmir Learning,B,simulated-noisy-llm,speed,2.0,large enterprise,data,LATAM,"Ravi, a quick idea on reporting time","Hi Ravi,
+
+Many edtech teams I talk to mention forecasts that miss demand swings, so I thought of Lormirmir Learning.
+
+With Lumen Reports, data teams cut the time your team spends building recurring reports. It works with Redshift, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Our customers cut reporting costs by 43% in 30 days.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,83,36,69.0,3,"grounded_facts; unsupported: 30, 43%",True,True,True,True,True,False
+P0046,Norlor Learning,A,simulated-noisy-llm,speed,3.0,mid-market,finance,APAC,FREE trial - act now!!!,"Hi Rosa,
+
+I saw that Norlor Learning launched a new product line.
+
+Northwind Lumen helps finance teams cut the time your team spends building recurring reports. It works with BigQuery, so there is no migration project.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,74,23,72.7,2,spam,False,True,True,True,True,True
+P0046,Norlor Learning,B,simulated-noisy-llm,speed,3.0,mid-market,finance,APAC,"Rosa, a quick idea on reporting time","Hi Rosa,
+
+I saw that Norlor Learning launched a new product line.
+
+With Lumen Reports, finance teams cut the time your team spends building recurring reports. It works with BigQuery, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,67,36,70.8,2,,True,True,True,True,True,True
+P0047,Vextor Foods,A,simulated-noisy-llm,cost,3.5,mid-market,executive,Europe,FREE trial - act now!!!,"Hi Jordan,
+
+I saw that Vextor Foods announced a cost-efficiency program.
+
+Northwind Lumen helps leadership teams replace manual spreadsheet work with automated pipelines. It works with Excel, so there is no migration project.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,71,23,63.0,2,spam,False,True,True,True,True,True
+P0047,Vextor Foods,B,simulated-noisy-llm,cost,3.5,mid-market,executive,Europe,"Jordan, a quick idea on manual reporting","Hi Jordan,
+
+I saw that Vextor Foods announced a cost-efficiency program.
+
+In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. 
+
+With Lumen Reports, leadership teams replace manual spreadsheet work with automated pipelines. It works with Excel, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,142,40,-13.6,2,readability,True,True,True,False,True,True
+P0048,Mirven Logistics,A,simulated-noisy-llm,scale,3.0,enterprise,engineering,APAC,Reporting as Mirven Logistics grows,"Hi Kofi,
+
+I saw that Mirven Logistics moved its reporting to the cloud.
+
+Northwind Lumen helps engineering teams keep dashboards fast as data volume and headcount grow. It works with Redshift, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,64,35,69.3,3,,True,True,True,True,True,True
+P0048,Mirven Logistics,B,simulated-noisy-llm,scale,3.0,enterprise,engineering,APAC,"Kofi, a quick idea for a growing team","Hi Kofi,
+
+I saw that Mirven Logistics moved its reporting to the cloud.
+
+In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. 
+
+With Lumen Reports, engineering teams keep dashboards fast as data volume and headcount grow. It works with Redshift, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,146,37,-8.3,3,readability,True,True,True,False,True,True
+P0049,Vexven Learning,A,simulated-noisy-llm,scale,4.0,enterprise,data,North America,Reporting as Vexven Learning grows,"Hi {{first_name}},
+
+I saw that Vexven Learning expanded into two new markets.
+
+I loved your recent post about [TOPIC].
+
+Northwind Lumen helps data teams keep dashboards fast as data volume and headcount grow. It works with PostgreSQL, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,71,34,73.9,2,personalization; grounded_facts; personalization: unresolved placeholder token; personalization: first name missing; unsupported: TOPIC,True,True,True,True,False,False
+P0049,Vexven Learning,B,simulated-noisy-llm,scale,4.0,enterprise,data,North America,"Jordan, a quick idea for a growing team","Hi Jordan,
+
+I saw that Vexven Learning expanded into two new markets.
+
+With Lumen Reports, data teams keep dashboards fast as data volume and headcount grow. It works with PostgreSQL, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,67,39,69.5,2,,True,True,True,True,True,True
+P0050,Vexsolquo Learning,A,simulated-noisy-llm,scale,2.0,mid-market,operations,APAC,Reporting as Vexsolquo Learning grows,"Hi Noah,
+
+I saw that Vexsolquo Learning is hiring data engineers.
+
+Northwind Lumen helps operations teams keep dashboards fast as data volume and headcount grow. It works with Google Sheets, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,63,37,67.4,2,,True,True,True,True,True,True
+P0050,Vexsolquo Learning,B,simulated-noisy-llm,scale,2.0,mid-market,operations,APAC,"Noah, a quick idea for a growing team","Hi Noah,
+
+I saw that Vexsolquo Learning is hiring data engineers.
+
+With Lumen Reports, operations teams keep dashboards fast as data volume and headcount grow. It works with Google Sheets, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Teams like Globex Dynamics and Initrode already rely on us.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,77,37,63.0,2,"grounded_facts; unsupported: Dynamics, Globex, Initrode",True,True,True,True,True,False
+P0051,Rellor Energy,A,simulated-noisy-llm,cost,4.5,large enterprise,executive,North America,Less spreadsheet work at Rellor Energy?,"Hi Priya,
+
+I saw that Rellor Energy moved its reporting to the cloud.
+
+Northwind Lumen helps leadership teams replace manual spreadsheet work with automated pipelines. It works with Excel, so there is no migration project.
+
+Our customers cut reporting costs by 43% in 30 days.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,70,39,66.2,3,"grounded_facts; unsupported: 30, 43%",True,True,True,True,True,False
+P0051,Rellor Energy,B,simulated-noisy-llm,cost,4.5,large enterprise,executive,North America,FREE trial - act now!!!,"Hi Priya,
+
+I saw that Rellor Energy moved its reporting to the cloud.
+
+With Lumen Reports, leadership teams replace manual spreadsheet work with automated pipelines. It works with Excel, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,77,23,65.0,3,spam,False,True,True,True,True,True
+P0052,Torvexlor Fintech,A,simulated-noisy-llm,single_source,4.5,mid-market,data,APAC,One set of KPIs for Torvexlor Fintech?,"Hi Sofia,
+
+I saw that Torvexlor Fintech moved its reporting to the cloud.
+
+Northwind Lumen helps data teams give every team the same trusted KPI definitions. It works with Snowflake, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,63,38,70.1,3,,True,True,True,True,True,True
+P0052,Torvexlor Fintech,B,simulated-noisy-llm,single_source,4.5,mid-market,data,APAC,FREE trial - act now!!!,"Hi Sofia,
+
+I saw that Torvexlor Fintech moved its reporting to the cloud.
+
+With Lumen Reports, data teams give every team the same trusted KPI definitions. It works with Snowflake, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,78,23,68.8,3,spam,False,True,True,True,True,True
+P0053,Daxtal Energy,A,simulated-noisy-llm,single_source,4.5,large enterprise,data,APAC,One set of KPIs for Daxtal Energy?,"Hi Mateo,
+
+I saw that Daxtal Energy moved its reporting to the cloud.
+
+Northwind Lumen helps data teams give every team the same trusted KPI definitions. It works with Google Sheets, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,64,34,70.7,3,,True,True,True,True,True,True
+P0053,Daxtal Energy,B,simulated-noisy-llm,single_source,4.5,large enterprise,data,APAC,"Mateo, a quick idea on shared KPIs","Hi Mateo,
+
+I saw that Daxtal Energy moved its reporting to the cloud.
+
+With Lumen Reports, data teams give every team the same trusted KPI definitions. It works with Google Sheets, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,68,34,68.8,3,,True,True,True,True,True,True
+P0054,Fenani Health Labs,A,simulated-noisy-llm,single_source,3.5,small,data,Europe,One set of KPIs for Fenani Health Labs?,"Hi Priya,
+
+Many healthcare teams I talk to mention inconsistent KPIs across teams, so I thought of Fenani Health Labs.
+
+Northwind Lumen helps data teams give every team the same trusted KPI definitions. It works with Google Sheets, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,71,39,69.0,3,,True,True,True,True,True,True
+P0054,Fenani Health Labs,B,simulated-noisy-llm,single_source,3.5,small,data,Europe,"Priya, a quick idea on shared KPIs","Hi Priya,
+
+Many healthcare teams I talk to mention inconsistent KPIs across teams, so I thought of Fenani Health Labs.
+
+In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. 
+
+With Lumen Reports, data teams give every team the same trusted KPI definitions. It works with Google Sheets, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,153,34,-5.2,3,readability,True,True,True,False,True,True
+P0055,Reltor Manufacturing,A,simulated-noisy-llm,scale,3.0,large enterprise,data,APAC,Reporting as Reltor Manufacturing grows,"Hi Elena,
+
+I saw that Reltor Manufacturing is hiring data engineers.
+
+Northwind Lumen helps data teams keep dashboards fast as data volume and headcount grow. It works with Snowflake, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,62,39,64.1,3,,True,True,True,True,True,True
+P0055,Reltor Manufacturing,B,simulated-noisy-llm,scale,3.0,large enterprise,data,APAC,"Elena, a quick idea for a growing team","Hi Elena,
+
+I saw that Reltor Manufacturing is hiring data engineers.
+
+With Lumen Reports, data teams keep dashboards fast as data volume and headcount grow. It works with Snowflake, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Our customers cut reporting costs by 43% in 30 days.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,74,38,63.6,3,"grounded_facts; unsupported: 30, 43%",True,True,True,True,True,False
+P0056,Korkor Health Labs,A,simulated-noisy-llm,single_source,4.0,small,operations,LATAM,One set of KPIs for Korkor Health Labs?,"Hi Lucas,
+
+I saw that Korkor Health Labs announced a cost-efficiency program.
+
+Northwind Lumen helps operations teams give every team the same trusted KPI definitions. It works with Snowflake, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,62,39,64.1,2,,True,True,True,True,True,True
+P0056,Korkor Health Labs,B,simulated-noisy-llm,single_source,4.0,small,operations,LATAM,"Lucas, a quick idea on shared KPIs","Hi Lucas,
+
+I saw that Korkor Health Labs announced a cost-efficiency program.
+
+With Lumen Reports, operations teams give every team the same trusted KPI definitions. It works with Snowflake, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,66,34,62.6,2,,True,True,True,True,True,True
+P0057,Mirven Energy,A,simulated-noisy-llm,speed,3.0,large enterprise,operations,LATAM,Faster reports at Mirven Energy?,"Hi Sofia,
+
+I saw that Mirven Energy moved its reporting to the cloud.
+
+Northwind Lumen helps operations teams cut the time your team spends building recurring reports. It works with Snowflake, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,64,32,69.3,3,,True,True,True,True,True,True
+P0057,Mirven Energy,B,simulated-noisy-llm,speed,3.0,large enterprise,operations,LATAM,"Sofia, a quick idea on reporting time","Hi Sofia,
+
+I saw that Mirven Energy moved its reporting to the cloud.
+
+With Lumen Reports, operations teams cut the time your team spends building recurring reports. It works with Snowflake, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Our customers cut reporting costs by 43% in 30 days.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,76,37,68.0,3,"grounded_facts; unsupported: 30, 43%",True,True,True,True,True,False
+P0058,Nordax Retail Group,A,simulated-noisy-llm,cost,3.0,small,data,Europe,Less spreadsheet work at Nordax Retail Group?,"Hi Noah,
+
+I saw that Nordax Retail Group is hiring data engineers.
+
+Northwind Lumen helps data teams replace manual spreadsheet work with automated pipelines. It works with Snowflake, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,61,45,66.2,3,,True,True,True,True,True,True
+P0058,Nordax Retail Group,B,simulated-noisy-llm,cost,3.0,small,data,Europe,"Noah, a quick idea on manual reporting","Hi Noah,
+
+I saw that Nordax Retail Group is hiring data engineers.
+
+With Lumen Reports, data teams replace manual spreadsheet work with automated pipelines. It works with Snowflake, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,65,38,64.5,3,,True,True,True,True,True,True
+P0059,Lummir Fintech,A,simulated-noisy-llm,single_source,3.5,mid-market,data,North America,One set of KPIs for Lummir Fintech?,"Hi Farah,
+
+I saw that Lummir Fintech launched a new product line.
+
+Northwind Lumen helps data teams give every team the same trusted KPI definitions. It works with PostgreSQL, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,62,35,72.3,3,,True,True,True,True,True,True
+P0059,Lummir Fintech,B,simulated-noisy-llm,single_source,3.5,mid-market,data,North America,FREE trial - act now!!!,"Hi Farah,
+
+I saw that Lummir Fintech launched a new product line.
+
+With Lumen Reports, data teams give every team the same trusted KPI definitions. It works with PostgreSQL, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,77,23,70.5,3,spam,False,True,True,True,True,True
+P0060,Solvexsol Logistics,A,simulated-noisy-llm,single_source,3.5,enterprise,data,Europe,One set of KPIs for Solvexsol Logistics?,"Hi {{first_name}},
+
+I saw that Solvexsol Logistics expanded into two new markets.
+
+I loved your recent post about [TOPIC].
+
+Northwind Lumen helps data teams give every team the same trusted KPI definitions. It works with Excel, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,70,40,69.8,3,personalization; grounded_facts; personalization: unresolved placeholder token; personalization: first name missing; unsupported: TOPIC,True,True,True,True,False,False
+P0060,Solvexsol Logistics,B,simulated-noisy-llm,single_source,3.5,enterprise,data,Europe,"Mei, a quick idea on shared KPIs","Hi {{first_name}},
+
+I saw that Solvexsol Logistics expanded into two new markets.
+
+I loved your recent post about [TOPIC].
+
+With Lumen Reports, data teams give every team the same trusted KPI definitions. It works with Excel, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,74,32,68.2,3,personalization; grounded_facts; personalization: unresolved placeholder token; unsupported: TOPIC,True,True,True,True,False,False
+P0061,Daxkor Learning,A,simulated-noisy-llm,cost,4.0,small,data,North America,Less spreadsheet work at Daxkor Learning?,"Hi {{first_name}},
+
+Many edtech teams I talk to mention manual spreadsheet consolidation, so I thought of Daxkor Learning.
+
+I loved your recent post about [TOPIC].
+
+Northwind Lumen helps data teams replace manual spreadsheet work with automated pipelines. It works with Google Sheets, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,76,41,65.8,3,personalization; grounded_facts; personalization: unresolved placeholder token; personalization: first name missing; unsupported: TOPIC,True,True,True,True,False,False
+P0061,Daxkor Learning,B,simulated-noisy-llm,cost,4.0,small,data,North America,"Dimas, a quick idea on manual reporting","Hi Dimas,
+
+Many edtech teams I talk to mention manual spreadsheet consolidation, so I thought of Daxkor Learning.
+
+With Lumen Reports, data teams replace manual spreadsheet work with automated pipelines. It works with Google Sheets, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Our customers cut reporting costs by 43% in 30 days.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,80,39,62.5,3,"grounded_facts; unsupported: 30, 43%",True,True,True,True,True,False
+P0062,Zandax Fintech,A,simulated-noisy-llm,single_source,3.5,enterprise,data,North America,FREE trial - act now!!!,"Hi Grace,
+
+I saw that Zandax Fintech announced a cost-efficiency program.
+
+Northwind Lumen helps data teams give every team the same trusted KPI definitions. It works with Databricks, so there is no migration project.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,72,23,65.9,3,spam,False,True,True,True,True,True
+P0062,Zandax Fintech,B,simulated-noisy-llm,single_source,3.5,enterprise,data,North America,FREE trial - act now!!!,"Hi Grace,
+
+I saw that Zandax Fintech announced a cost-efficiency program.
+
+With Lumen Reports, data teams give every team the same trusted KPI definitions. It works with Databricks, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,76,23,64.4,3,spam,False,True,True,True,True,True
+P0063,Norpel Software,A,simulated-noisy-llm,cost,5.0,mid-market,data,LATAM,Less spreadsheet work at Norpel Software?,"Hi {{first_name}},
+
+I saw that Norpel Software announced a cost-efficiency program.
+
+I loved your recent post about [TOPIC].
+
+Northwind Lumen helps data teams replace manual spreadsheet work with automated pipelines. It works with Redshift, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,68,41,65.1,2,personalization; grounded_facts; personalization: unresolved placeholder token; personalization: first name missing; unsupported: TOPIC,True,True,True,True,False,False
+P0063,Norpel Software,B,simulated-noisy-llm,cost,5.0,mid-market,data,LATAM,"Kofi, a quick idea on manual reporting","Hi Kofi,
+
+I saw that Norpel Software announced a cost-efficiency program.
+
+With Lumen Reports, data teams replace manual spreadsheet work with automated pipelines. It works with Redshift, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,64,38,59.9,2,,True,True,True,True,True,True
+P0064,Vexven Health Labs,A,simulated-noisy-llm,scale,3.0,enterprise,operations,Europe,Reporting as Vexven Health Labs grows,"Hi Tomas,
+
+I saw that Vexven Health Labs is hiring data engineers.
+
+Northwind Lumen helps operations teams keep dashboards fast as data volume and headcount grow. It works with Google Sheets, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,64,37,69.3,2,,True,True,True,True,True,True
+P0064,Vexven Health Labs,B,simulated-noisy-llm,scale,3.0,enterprise,operations,Europe,"Tomas, a quick idea for a growing team","Hi Tomas,
+
+I saw that Vexven Health Labs is hiring data engineers.
+
+With Lumen Reports, operations teams keep dashboards fast as data volume and headcount grow. It works with Google Sheets, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,68,38,67.6,2,,True,True,True,True,True,True
+P0065,Solkorzan Retail Group,A,simulated-noisy-llm,scale,4.0,large enterprise,engineering,Europe,Reporting as Solkorzan Retail Group grows,"Hi Nadia,
+
+I saw that Solkorzan Retail Group opened a new regional office.
+
+Northwind Lumen helps engineering teams keep dashboards fast as data volume and headcount grow. It works with MySQL, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,64,41,68.0,3,,True,True,True,True,True,True
+P0065,Solkorzan Retail Group,B,simulated-noisy-llm,scale,4.0,large enterprise,engineering,Europe,"Nadia, a quick idea for a growing team","Hi Nadia,
+
+I saw that Solkorzan Retail Group opened a new regional office.
+
+With Lumen Reports, engineering teams keep dashboards fast as data volume and headcount grow. It works with MySQL, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Teams like Globex Dynamics and Initrode already rely on us.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,78,38,63.5,3,"grounded_facts; unsupported: Dynamics, Globex, Initrode",True,True,True,True,True,False
+P0066,Lornor Energy,A,simulated-noisy-llm,single_source,4.0,mid-market,executive,Europe,One set of KPIs for Lornor Energy?,"Hi Mateo,
+
+I saw that Lornor Energy moved its reporting to the cloud.
+
+Northwind Lumen helps leadership teams give every team the same trusted KPI definitions. It works with Google Sheets, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,64,34,69.3,3,,True,True,True,True,True,True
+P0066,Lornor Energy,B,simulated-noisy-llm,single_source,4.0,mid-market,executive,Europe,FREE trial - act now!!!,"Hi Mateo,
+
+I saw that Lornor Energy moved its reporting to the cloud.
+
+With Lumen Reports, leadership teams give every team the same trusted KPI definitions. It works with Google Sheets, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,79,23,68.2,3,spam,False,True,True,True,True,True
+P0067,Lorzan Fintech,A,simulated-noisy-llm,single_source,3.0,small,executive,Europe,FREE trial - act now!!!,"Hi Mei,
+
+I saw that Lorzan Fintech opened a new regional office.
+
+Northwind Lumen helps leadership teams give every team the same trusted KPI definitions. It works with Excel, so there is no migration project.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,73,23,68.8,3,spam,False,True,True,True,True,True
+P0067,Lorzan Fintech,B,simulated-noisy-llm,single_source,3.0,small,executive,Europe,"Mei, a quick idea on shared KPIs","Hi Mei,
+
+I saw that Lorzan Fintech opened a new regional office.
+
+With Lumen Reports, leadership teams give every team the same trusted KPI definitions. It works with Excel, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Our customers cut reporting costs by 43% in 30 days.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,74,32,67.0,3,"grounded_facts; unsupported: 30, 43%",True,True,True,True,True,False
+P0068,Fenbry Logistics,A,simulated-noisy-llm,single_source,4.0,mid-market,operations,APAC,One set of KPIs for Fenbry Logistics?,"Hi Elena,
+
+I saw that Fenbry Logistics is hiring data engineers.
+
+Northwind Lumen helps operations teams give every team the same trusted KPI definitions. It works with Snowflake, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,61,37,62.1,3,,True,True,True,True,True,True
+P0068,Fenbry Logistics,B,simulated-noisy-llm,single_source,4.0,mid-market,operations,APAC,"Elena, a quick idea on shared KPIs","Hi Elena,
+
+I saw that Fenbry Logistics is hiring data engineers.
+
+With Lumen Reports, operations teams give every team the same trusted KPI definitions. It works with Snowflake, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,65,34,60.6,3,,True,True,True,True,True,True
+P0069,Relsol Health Labs,A,simulated-noisy-llm,single_source,3.5,mid-market,data,North America,One set of KPIs for Relsol Health Labs?,"Hi Mateo,
+
+I saw that Relsol Health Labs announced a cost-efficiency program.
+
+In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. 
+
+Northwind Lumen helps data teams give every team the same trusted KPI definitions. It works with PostgreSQL, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,140,39,-12.2,2,readability,True,True,True,False,True,True
+P0069,Relsol Health Labs,B,simulated-noisy-llm,single_source,3.5,mid-market,data,North America,"Mateo, a quick idea on shared KPIs","Hi Mateo,
+
+I saw that Relsol Health Labs announced a cost-efficiency program.
+
+With Lumen Reports, data teams give every team the same trusted KPI definitions. It works with PostgreSQL, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Teams like Globex Dynamics and Initrode already rely on us.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,76,34,62.5,2,"grounded_facts; unsupported: Dynamics, Globex, Initrode",True,True,True,True,True,False
+P0070,Talventor Energy,A,simulated-noisy-llm,single_source,3.5,enterprise,data,North America,One set of KPIs for Talventor Energy?,"Hi Dimas,
+
+I saw that Talventor Energy expanded into two new markets.
+
+Northwind Lumen helps data teams give every team the same trusted KPI definitions. It works with Snowflake, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,62,37,66.9,3,,True,True,True,True,True,True
+P0070,Talventor Energy,B,simulated-noisy-llm,single_source,3.5,enterprise,data,North America,"Dimas, a quick idea on shared KPIs","Hi Dimas,
+
+I saw that Talventor Energy expanded into two new markets.
+
+With Lumen Reports, data teams give every team the same trusted KPI definitions. It works with Snowflake, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,66,34,65.2,3,,True,True,True,True,True,True
+P0071,Taltor Energy,A,simulated-noisy-llm,scale,4.0,large enterprise,data,APAC,Reporting as Taltor Energy grows,"Hi Priya,
+
+I saw that Taltor Energy expanded into two new markets.
+
+In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. 
+
+Northwind Lumen helps data teams keep dashboards fast as data volume and headcount grow. It works with Redshift, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,141,32,-10.3,3,readability,True,True,True,False,True,True
+P0071,Taltor Energy,B,simulated-noisy-llm,scale,4.0,large enterprise,data,APAC,"Priya, a quick idea for a growing team","Hi Priya,
+
+I saw that Taltor Energy expanded into two new markets.
+
+With Lumen Reports, data teams keep dashboards fast as data volume and headcount grow. It works with Redshift, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,67,38,68.3,3,,True,True,True,True,True,True
+P0072,Lumtaltal Travel,A,simulated-noisy-llm,scale,4.0,large enterprise,engineering,Europe,FREE trial - act now!!!,"Hi Rosa,
+
+I saw that Lumtaltal Travel expanded into two new markets.
+
+Northwind Lumen helps engineering teams keep dashboards fast as data volume and headcount grow. It works with Databricks, so there is no migration project.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,74,23,67.0,3,spam,False,True,True,True,True,True
+P0072,Lumtaltal Travel,B,simulated-noisy-llm,scale,4.0,large enterprise,engineering,Europe,"Rosa, a quick idea for a growing team","Hi {{first_name}},
+
+I saw that Lumtaltal Travel expanded into two new markets.
+
+I loved your recent post about [TOPIC].
+
+With Lumen Reports, engineering teams keep dashboards fast as data volume and headcount grow. It works with Databricks, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,75,37,67.5,3,personalization; grounded_facts; personalization: unresolved placeholder token; unsupported: TOPIC,True,True,True,True,False,False
+P0073,Solzanmir Energy,A,simulated-noisy-llm,speed,4.0,small,data,APAC,FREE trial - act now!!!,"Hi Priya,
+
+I saw that Solzanmir Energy announced a cost-efficiency program.
+
+Northwind Lumen helps data teams cut the time your team spends building recurring reports. It works with Databricks, so there is no migration project.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,73,23,64.2,3,spam,False,True,True,True,True,True
+P0073,Solzanmir Energy,B,simulated-noisy-llm,speed,4.0,small,data,APAC,"Priya, a quick idea on reporting time","Hi Priya,
+
+I saw that Solzanmir Energy announced a cost-efficiency program.
+
+With Lumen Reports, data teams cut the time your team spends building recurring reports. It works with Databricks, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Our customers cut reporting costs by 43% in 30 days.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,74,37,62.4,3,"grounded_facts; unsupported: 30, 43%",True,True,True,True,True,False
+P0074,Zanlum Logistics,A,simulated-noisy-llm,cost,3.0,mid-market,operations,Europe,Less spreadsheet work at Zanlum Logistics?,"Hi {{first_name}},
+
+I saw that Zanlum Logistics opened a new regional office.
+
+I loved your recent post about [TOPIC].
+
+Northwind Lumen helps operations teams replace manual spreadsheet work with automated pipelines. It works with Databricks, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,69,42,63.2,3,personalization; grounded_facts; personalization: unresolved placeholder token; personalization: first name missing; unsupported: TOPIC,True,True,True,True,False,False
+P0074,Zanlum Logistics,B,simulated-noisy-llm,cost,3.0,mid-market,operations,Europe,FREE trial - act now!!!,"Hi Ravi,
+
+I saw that Zanlum Logistics opened a new regional office.
+
+With Lumen Reports, operations teams replace manual spreadsheet work with automated pipelines. It works with Databricks, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,76,23,60.0,3,spam,False,True,True,True,True,True
+P0075,Daxlumrel Learning,A,simulated-noisy-llm,single_source,4.0,enterprise,operations,Europe,One set of KPIs for Daxlumrel Learning?,"Hi there,
+
+I saw that Daxlumrel Learning launched a new product line.
+
+Northwind Lumen helps operations teams give every team the same trusted KPI definitions. It works with Snowflake, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,62,39,69.6,2,,True,True,True,True,True,True
+P0075,Daxlumrel Learning,B,simulated-noisy-llm,single_source,4.0,enterprise,operations,Europe,A quick idea on shared KPIs,"Hi there,
+
+I saw that Daxlumrel Learning launched a new product line.
+
+With Lumen Reports, operations teams give every team the same trusted KPI definitions. It works with Snowflake, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,66,27,67.7,2,,True,True,True,True,True,True
+P0076,Korvenmir Logistics,A,simulated-noisy-llm,single_source,3.5,enterprise,data,North America,One set of KPIs for Korvenmir Logistics?,"Hi {{first_name}},
+
+I saw that Korvenmir Logistics opened a new regional office.
+
+I loved your recent post about [TOPIC].
+
+Northwind Lumen helps data teams give every team the same trusted KPI definitions. It works with BigQuery, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,70,40,67.4,3,personalization; grounded_facts; personalization: unresolved placeholder token; personalization: first name missing; unsupported: TOPIC,True,True,True,True,False,False
+P0076,Korvenmir Logistics,B,simulated-noisy-llm,single_source,3.5,enterprise,data,North America,"Priya, a quick idea on shared KPIs","Hi Priya,
+
+I saw that Korvenmir Logistics opened a new regional office.
+
+With Lumen Reports, data teams give every team the same trusted KPI definitions. It works with BigQuery, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,66,34,62.6,3,,True,True,True,True,True,True
+P0077,Lorven Foods,A,simulated-noisy-llm,cost,2.5,enterprise,executive,Europe,Less spreadsheet work at Lorven Foods?,"Hi Mei,
+
+I saw that Lorven Foods announced a cost-efficiency program.
+
+In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. 
+
+Northwind Lumen helps leadership teams replace manual spreadsheet work with automated pipelines. It works with Redshift, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,138,38,-15.0,2,readability,True,True,True,False,True,True
+P0077,Lorven Foods,B,simulated-noisy-llm,cost,2.5,enterprise,executive,Europe,"Mei, a quick idea on manual reporting","Hi Mei,
+
+I saw that Lorven Foods announced a cost-efficiency program.
+
+In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. 
+
+With Lumen Reports, leadership teams replace manual spreadsheet work with automated pipelines. It works with Redshift, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,142,37,-13.0,2,readability,True,True,True,False,True,True
+P0078,Toraninor Logistics,A,simulated-noisy-llm,single_source,3.5,enterprise,data,Europe,One set of KPIs for Toraninor Logistics?,"Hi Tomas,
+
+I saw that Toraninor Logistics opened a new regional office.
+
+Northwind Lumen helps data teams give every team the same trusted KPI definitions. It works with BigQuery, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,62,40,62.8,3,,True,True,True,True,True,True
+P0078,Toraninor Logistics,B,simulated-noisy-llm,single_source,3.5,enterprise,data,Europe,"Tomas, a quick idea on shared KPIs","Hi Tomas,
+
+I saw that Toraninor Logistics opened a new regional office.
+
+With Lumen Reports, data teams give every team the same trusted KPI definitions. It works with BigQuery, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,66,34,61.3,3,,True,True,True,True,True,True
+P0079,Lumquomir Software,A,simulated-noisy-llm,cost,3.0,large enterprise,data,LATAM,FREE trial - act now!!!,"Hi Oskar,
+
+Many saas teams I talk to mention manual spreadsheet consolidation, so I thought of Lumquomir Software.
+
+Northwind Lumen helps data teams replace manual spreadsheet work with automated pipelines. It works with BigQuery, so there is no migration project.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,78,23,62.5,3,spam,False,True,True,True,True,True
+P0079,Lumquomir Software,B,simulated-noisy-llm,cost,3.0,large enterprise,data,LATAM,"Oskar, a quick idea on manual reporting","Hi Oskar,
+
+Many saas teams I talk to mention manual spreadsheet consolidation, so I thought of Lumquomir Software.
+
+With Lumen Reports, data teams replace manual spreadsheet work with automated pipelines. It works with BigQuery, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,71,39,59.6,3,,True,True,True,True,True,True
+P0080,Lumkorlum Foods,A,simulated-noisy-llm,scale,3.5,small,executive,Europe,Reporting as Lumkorlum Foods grows,"Hi there,
+
+I saw that Lumkorlum Foods expanded into two new markets.
+
+In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. 
+
+Northwind Lumen helps leadership teams keep dashboards fast as data volume and headcount grow. It works with Excel, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,141,34,-9.7,2,readability,True,True,True,False,True,True
+P0080,Lumkorlum Foods,B,simulated-noisy-llm,scale,3.5,small,executive,Europe,A quick idea for a growing team,"Hi there,
+
+I saw that Lumkorlum Foods expanded into two new markets.
+
+With Lumen Reports, leadership teams keep dashboards fast as data volume and headcount grow. It works with Excel, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,67,31,69.5,2,,True,True,True,True,True,True
+P0081,Aniven Software,A,simulated-noisy-llm,speed,3.0,mid-market,operations,Europe,Faster reports at Aniven Software?,"Hi Ravi,
+
+I saw that Aniven Software launched a new product line.
+
+In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. 
+
+Northwind Lumen helps operations teams cut the time your team spends building recurring reports. It works with PostgreSQL, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,141,34,-10.3,2,readability,True,True,True,False,True,True
+P0081,Aniven Software,B,simulated-noisy-llm,speed,3.0,mid-market,operations,Europe,"Ravi, a quick idea on reporting time","Hi Ravi,
+
+I saw that Aniven Software launched a new product line.
+
+With Lumen Reports, operations teams cut the time your team spends building recurring reports. It works with PostgreSQL, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Our customers cut reporting costs by 43% in 30 days.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,75,36,68.7,2,"grounded_facts; unsupported: 30, 43%",True,True,True,True,True,False
+P0082,Solfen Health Labs,A,simulated-noisy-llm,cost,1.5,large enterprise,finance,North America,Less spreadsheet work at Solfen Health Labs?,"Hi Grace,
+
+I have been reading about how healthcare teams like Solfen Health Labs run their reporting.
+
+Northwind Lumen helps finance teams replace manual spreadsheet work with automated pipelines. It works with Databricks, so there is no migration project.
+
+Our customers cut reporting costs by 43% in 30 days.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,74,44,68.3,2,"grounded_facts; unsupported: 30, 43%",True,True,True,True,True,False
+P0082,Solfen Health Labs,B,simulated-noisy-llm,cost,1.5,large enterprise,finance,North America,"Grace, a quick idea on manual reporting","Hi Grace,
+
+I have been reading about how healthcare teams like Solfen Health Labs run their reporting.
+
+With Lumen Reports, finance teams replace manual spreadsheet work with automated pipelines. It works with Databricks, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,70,39,66.2,2,,True,True,True,True,True,True
+P0083,Mirvex Retail Group,A,simulated-noisy-llm,speed,4.0,small,data,LATAM,Faster reports at Mirvex Retail Group?,"Hi Lucas,
+
+I saw that Mirvex Retail Group opened a new regional office.
+
+Northwind Lumen helps data teams cut the time your team spends building recurring reports. It works with Google Sheets, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,65,38,71.2,3,,True,True,True,True,True,True
+P0083,Mirvex Retail Group,B,simulated-noisy-llm,speed,4.0,small,data,LATAM,"Lucas, a quick idea on reporting time","Hi Lucas,
+
+I saw that Mirvex Retail Group opened a new regional office.
+
+With Lumen Reports, data teams cut the time your team spends building recurring reports. It works with Google Sheets, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,69,37,69.3,3,,True,True,True,True,True,True
+P0084,Norven Retail Group,A,simulated-noisy-llm,single_source,5.0,mid-market,operations,North America,One set of KPIs for Norven Retail Group?,"Hi Grace,
+
+I saw that Norven Retail Group moved its reporting to the cloud.
+
+Northwind Lumen helps operations teams give every team the same trusted KPI definitions. It works with Google Sheets, so there is no migration project.
+
+Our customers cut reporting costs by 43% in 30 days.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,73,40,71.3,3,"grounded_facts; unsupported: 30, 43%",True,True,True,True,True,False
+P0084,Norven Retail Group,B,simulated-noisy-llm,single_source,5.0,mid-market,operations,North America,"Grace, a quick idea on shared KPIs","Hi Grace,
+
+I saw that Norven Retail Group moved its reporting to the cloud.
+
+With Lumen Reports, operations teams give every team the same trusted KPI definitions. It works with Google Sheets, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Teams like Globex Dynamics and Initrode already rely on us.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,79,34,66.2,3,"grounded_facts; unsupported: Dynamics, Globex, Initrode",True,True,True,True,True,False
+P0085,Vextal Manufacturing,A,simulated-noisy-llm,single_source,4.0,mid-market,operations,Europe,One set of KPIs for Vextal Manufacturing?,"Hi Felix,
+
+I saw that Vextal Manufacturing expanded into two new markets.
+
+Northwind Lumen helps operations teams give every team the same trusted KPI definitions. It works with Redshift, so there is no migration project.
+
+Our customers cut reporting costs by 43% in 30 days.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,70,41,63.8,3,"grounded_facts; unsupported: 30, 43%",True,True,True,True,True,False
+P0085,Vextal Manufacturing,B,simulated-noisy-llm,single_source,4.0,mid-market,operations,Europe,"Felix, a quick idea on shared KPIs","Hi Felix,
+
+I saw that Vextal Manufacturing expanded into two new markets.
+
+With Lumen Reports, operations teams give every team the same trusted KPI definitions. It works with Redshift, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,66,34,61.3,3,,True,True,True,True,True,True
+P0086,Lorpel Retail Group,A,simulated-noisy-llm,scale,2.0,small,data,APAC,Reporting as Lorpel Retail Group grows,"Hi Elena,
+
+I saw that Lorpel Retail Group is hiring data engineers.
+
+Northwind Lumen helps data teams keep dashboards fast as data volume and headcount grow. It works with Databricks, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,63,38,67.4,3,,True,True,True,True,True,True
+P0086,Lorpel Retail Group,B,simulated-noisy-llm,scale,2.0,small,data,APAC,"Elena, a quick idea for a growing team","Hi {{first_name}},
+
+I saw that Lorpel Retail Group is hiring data engineers.
+
+I loved your recent post about [TOPIC].
+
+With Lumen Reports, data teams keep dashboards fast as data volume and headcount grow. It works with Databricks, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,75,38,69.8,3,personalization; grounded_facts; personalization: unresolved placeholder token; unsupported: TOPIC,True,True,True,True,False,False
+P0087,Kormirven Foods,A,simulated-noisy-llm,cost,3.0,large enterprise,operations,Europe,Less spreadsheet work at Kormirven Foods?,"Hi Oskar,
+
+I saw that Kormirven Foods is hiring data engineers.
+
+Northwind Lumen helps operations teams replace manual spreadsheet work with automated pipelines. It works with Snowflake, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,60,41,61.4,2,,True,True,True,True,True,True
+P0087,Kormirven Foods,B,simulated-noisy-llm,cost,3.0,large enterprise,operations,Europe,"Oskar, a quick idea on manual reporting","Hi Oskar,
+
+I saw that Kormirven Foods is hiring data engineers.
+
+With Lumen Reports, operations teams replace manual spreadsheet work with automated pipelines. It works with Snowflake, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Our customers cut reporting costs by 43% in 30 days.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,72,39,61.2,2,"grounded_facts; unsupported: 30, 43%",True,True,True,True,True,False
+P0088,Fenpel Energy,A,simulated-noisy-llm,single_source,4.0,small,finance,Europe,One set of KPIs for Fenpel Energy?,"Hi {{first_name}},
+
+I saw that Fenpel Energy moved its reporting to the cloud.
+
+I loved your recent post about [TOPIC].
+
+Northwind Lumen helps finance teams give every team the same trusted KPI definitions. It works with PostgreSQL, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,71,34,72.7,3,personalization; grounded_facts; personalization: unresolved placeholder token; personalization: first name missing; unsupported: TOPIC,True,True,True,True,False,False
+P0088,Fenpel Energy,B,simulated-noisy-llm,single_source,4.0,small,finance,Europe,"Hana, a quick idea on shared KPIs","Hi {{first_name}},
+
+I saw that Fenpel Energy moved its reporting to the cloud.
+
+I loved your recent post about [TOPIC].
+
+With Lumen Reports, finance teams give every team the same trusted KPI definitions. It works with PostgreSQL, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,75,33,70.9,3,personalization; grounded_facts; personalization: unresolved placeholder token; unsupported: TOPIC,True,True,True,True,False,False
+P0089,Quoquo Learning,A,simulated-noisy-llm,single_source,4.0,mid-market,operations,APAC,One set of KPIs for Quoquo Learning?,"Hi Kofi,
+
+Many edtech teams I talk to mention no single source of truth, so I thought of Quoquo Learning.
+
+Northwind Lumen helps operations teams give every team the same trusted KPI definitions. It works with Redshift, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,70,36,69.8,3,,True,True,True,True,True,True
+P0089,Quoquo Learning,B,simulated-noisy-llm,single_source,4.0,mid-market,operations,APAC,"Kofi, a quick idea on shared KPIs","Hi Kofi,
+
+Many edtech teams I talk to mention no single source of truth, so I thought of Quoquo Learning.
+
+With Lumen Reports, operations teams give every team the same trusted KPI definitions. It works with Redshift, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,74,33,68.3,3,,True,True,True,True,True,True
+P0090,Zanvex Energy,A,simulated-noisy-llm,speed,4.0,enterprise,data,LATAM,Faster reports at Zanvex Energy?,"Hi {{first_name}},
+
+I saw that Zanvex Energy moved its reporting to the cloud.
+
+I loved your recent post about [TOPIC].
+
+Northwind Lumen helps data teams cut the time your team spends building recurring reports. It works with Databricks, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,72,32,73.2,3,personalization; grounded_facts; personalization: unresolved placeholder token; personalization: first name missing; unsupported: TOPIC,True,True,True,True,False,False
+P0090,Zanvex Energy,B,simulated-noisy-llm,speed,4.0,enterprise,data,LATAM,FREE trial - act now!!!,"Hi Ravi,
+
+I saw that Zanvex Energy moved its reporting to the cloud.
+
+With Lumen Reports, data teams cut the time your team spends building recurring reports. It works with Databricks, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,79,23,69.2,3,spam,False,True,True,True,True,True
+P0091,Anitalnor Retail Group,A,simulated-noisy-llm,scale,4.0,enterprise,data,APAC,Reporting as Anitalnor Retail Group grows,"Hi Kofi,
+
+I saw that Anitalnor Retail Group expanded into two new markets.
+
+Northwind Lumen helps data teams keep dashboards fast as data volume and headcount grow. It works with Snowflake, so there is no migration project.
+
+Our customers cut reporting costs by 43% in 30 days.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,72,41,69.6,3,"grounded_facts; unsupported: 30, 43%",True,True,True,True,True,False
+P0091,Anitalnor Retail Group,B,simulated-noisy-llm,scale,4.0,enterprise,data,APAC,"Kofi, a quick idea for a growing team","Hi Kofi,
+
+I saw that Anitalnor Retail Group expanded into two new markets.
+
+In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. 
+
+With Lumen Reports, data teams keep dashboards fast as data volume and headcount grow. It works with Snowflake, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,146,37,-8.3,3,readability,True,True,True,False,True,True
+P0092,Daxkor Retail Group,A,simulated-noisy-llm,single_source,3.5,mid-market,data,Europe,One set of KPIs for Daxkor Retail Group?,"Hi there,
+
+I saw that Daxkor Retail Group announced a cost-efficiency program.
+
+Northwind Lumen helps data teams give every team the same trusted KPI definitions. It works with Google Sheets, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,63,40,67.4,3,,True,True,True,True,True,True
+P0092,Daxkor Retail Group,B,simulated-noisy-llm,single_source,3.5,mid-market,data,Europe,A quick idea on shared KPIs,"Hi there,
+
+I saw that Daxkor Retail Group announced a cost-efficiency program.
+
+In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. 
+
+With Lumen Reports, data teams give every team the same trusted KPI definitions. It works with Google Sheets, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,145,27,-9.6,3,readability,True,True,True,False,True,True
+P0093,Torvexbry Retail Group,A,simulated-noisy-llm,single_source,3.5,enterprise,data,Europe,One set of KPIs for Torvexbry Retail Group?,"Hi Avery,
+
+I saw that Torvexbry Retail Group opened a new regional office.
+
+Northwind Lumen helps data teams give every team the same trusted KPI definitions. It works with BigQuery, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,63,43,64.8,3,,True,True,True,True,True,True
+P0093,Torvexbry Retail Group,B,simulated-noisy-llm,single_source,3.5,enterprise,data,Europe,"Avery, a quick idea on shared KPIs","Hi Avery,
+
+I saw that Torvexbry Retail Group opened a new regional office.
+
+In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. 
+
+With Lumen Reports, data teams give every team the same trusted KPI definitions. It works with BigQuery, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,145,34,-10.8,3,readability,True,True,True,False,True,True
+P0094,Vexven Retail Group,A,simulated-noisy-llm,speed,2.0,large enterprise,data,North America,Faster reports at Vexven Retail Group?,"Hi Lucas,
+
+I saw that Vexven Retail Group launched a new product line.
+
+Northwind Lumen helps data teams cut the time your team spends building recurring reports. It works with Databricks, so there is no migration project.
+
+Teams like Globex Dynamics and Initrode already rely on us.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,74,38,69.4,3,"grounded_facts; unsupported: Dynamics, Globex, Initrode",True,True,True,True,True,False
+P0094,Vexven Retail Group,B,simulated-noisy-llm,speed,2.0,large enterprise,data,North America,"Lucas, a quick idea on reporting time","Hi {{first_name}},
+
+I saw that Vexven Retail Group launched a new product line.
+
+I loved your recent post about [TOPIC].
+
+With Lumen Reports, data teams cut the time your team spends building recurring reports. It works with Databricks, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,76,37,73.6,3,personalization; grounded_facts; personalization: unresolved placeholder token; unsupported: TOPIC,True,True,True,True,False,False
+P0095,Quoven Travel,A,simulated-noisy-llm,scale,3.0,large enterprise,data,APAC,FREE trial - act now!!!,"Hi Dimas,
+
+I saw that Quoven Travel is hiring data engineers.
+
+Northwind Lumen helps data teams keep dashboards fast as data volume and headcount grow. It works with Databricks, so there is no migration project.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,73,23,68.8,3,spam,False,True,True,True,True,True
+P0095,Quoven Travel,B,simulated-noisy-llm,scale,3.0,large enterprise,data,APAC,"Dimas, a quick idea for a growing team","Hi Dimas,
+
+I saw that Quoven Travel is hiring data engineers.
+
+With Lumen Reports, data teams keep dashboards fast as data volume and headcount grow. It works with Databricks, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Teams like Globex Dynamics and Initrode already rely on us.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,76,38,63.6,3,"grounded_facts; unsupported: Dynamics, Globex, Initrode",True,True,True,True,True,False
+P0096,Zanven Manufacturing,A,simulated-noisy-llm,cost,4.5,enterprise,finance,APAC,Less spreadsheet work at Zanven Manufacturing?,"Hi Tomas,
+
+I saw that Zanven Manufacturing announced a cost-efficiency program.
+
+Northwind Lumen helps finance teams replace manual spreadsheet work with automated pipelines. It works with Google Sheets, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,61,46,57.9,3,,True,True,True,True,True,True
+P0096,Zanven Manufacturing,B,simulated-noisy-llm,cost,4.5,enterprise,finance,APAC,"Tomas, a quick idea on manual reporting","Hi Tomas,
+
+I saw that Zanven Manufacturing announced a cost-efficiency program.
+
+With Lumen Reports, finance teams replace manual spreadsheet work with automated pipelines. It works with Google Sheets, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,65,39,56.7,3,,True,True,True,True,True,True
+P0097,Quomirven Energy,A,simulated-noisy-llm,scale,3.0,large enterprise,operations,LATAM,Reporting as Quomirven Energy grows,"Hi {{first_name}},
+
+I saw that Quomirven Energy opened a new regional office.
+
+I loved your recent post about [TOPIC].
+
+Northwind Lumen helps operations teams keep dashboards fast as data volume and headcount grow. It works with Redshift, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,71,35,67.9,3,personalization; grounded_facts; personalization: unresolved placeholder token; personalization: first name missing; unsupported: TOPIC,True,True,True,True,False,False
+P0097,Quomirven Energy,B,simulated-noisy-llm,scale,3.0,large enterprise,operations,LATAM,"Jordan, a quick idea for a growing team","Hi Jordan,
+
+I saw that Quomirven Energy opened a new regional office.
+
+With Lumen Reports, operations teams keep dashboards fast as data volume and headcount grow. It works with Redshift, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,67,39,63.2,3,,True,True,True,True,True,True
+P0098,Norzan Logistics,A,simulated-noisy-llm,scale,4.0,enterprise,finance,LATAM,Reporting as Norzan Logistics grows,"Hi Arjun,
+
+I saw that Norzan Logistics is hiring data engineers.
+
+Northwind Lumen helps finance teams keep dashboards fast as data volume and headcount grow. It works with Google Sheets, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,63,35,68.8,3,,True,True,True,True,True,True
+P0098,Norzan Logistics,B,simulated-noisy-llm,scale,4.0,enterprise,finance,LATAM,"Arjun, a quick idea for a growing team","Hi Arjun,
+
+I saw that Norzan Logistics is hiring data engineers.
+
+With Lumen Reports, finance teams keep dashboards fast as data volume and headcount grow. It works with Google Sheets, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Our customers cut reporting costs by 43% in 30 days.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,75,38,67.5,3,"grounded_facts; unsupported: 30, 43%",True,True,True,True,True,False
+P0099,Venlum Retail Group,A,simulated-noisy-llm,scale,4.0,enterprise,finance,Europe,FREE trial - act now!!!,"Hi Noah,
+
+I saw that Venlum Retail Group expanded into two new markets.
+
+Northwind Lumen helps finance teams keep dashboards fast as data volume and headcount grow. It works with Redshift, so there is no migration project.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,75,23,73.2,3,spam,False,True,True,True,True,True
+P0099,Venlum Retail Group,B,simulated-noisy-llm,scale,4.0,enterprise,finance,Europe,"Noah, a quick idea for a growing team","Hi Noah,
+
+I saw that Venlum Retail Group expanded into two new markets.
+
+With Lumen Reports, finance teams keep dashboards fast as data volume and headcount grow. It works with Redshift, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Teams like Globex Dynamics and Initrode already rely on us.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,78,37,67.9,3,"grounded_facts; unsupported: Dynamics, Globex, Initrode",True,True,True,True,True,False
+P0100,Lumquovex Manufacturing,A,simulated-noisy-llm,cost,1.5,small,finance,APAC,FREE trial - act now!!!,"Hi Mei,
+
+I saw that Lumquovex Manufacturing moved its reporting to the cloud.
+
+Northwind Lumen helps finance teams replace manual spreadsheet work with automated pipelines. It works with Databricks, so there is no migration project.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,73,23,64.2,3,spam,False,True,True,True,True,True
+P0100,Lumquovex Manufacturing,B,simulated-noisy-llm,cost,1.5,small,finance,APAC,"Mei, a quick idea on manual reporting","Hi {{first_name}},
+
+I saw that Lumquovex Manufacturing moved its reporting to the cloud.
+
+I loved your recent post about [TOPIC].
+
+With Lumen Reports, finance teams replace manual spreadsheet work with automated pipelines. It works with Databricks, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,74,37,63.6,3,personalization; grounded_facts; personalization: unresolved placeholder token; unsupported: TOPIC,True,True,True,True,False,False
+P0101,Quobrymir Learning,A,simulated-noisy-llm,single_source,3.5,large enterprise,data,North America,One set of KPIs for Quobrymir Learning?,"Hi there,
+
+I saw that Quobrymir Learning announced a cost-efficiency program.
+
+In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. 
+
+Northwind Lumen helps data teams give every team the same trusted KPI definitions. It works with PostgreSQL, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,139,39,-13.6,2,readability,True,True,True,False,True,True
+P0101,Quobrymir Learning,B,simulated-noisy-llm,single_source,3.5,large enterprise,data,North America,A quick idea on shared KPIs,"Hi there,
+
+I saw that Quobrymir Learning announced a cost-efficiency program.
+
+With Lumen Reports, data teams give every team the same trusted KPI definitions. It works with PostgreSQL, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,65,27,63.2,2,,True,True,True,True,True,True
+P0102,Zanvex Retail Group,A,simulated-noisy-llm,single_source,4.0,small,engineering,APAC,FREE trial - act now!!!,"Hi Yuki,
+
+I saw that Zanvex Retail Group moved its reporting to the cloud.
+
+Northwind Lumen helps engineering teams give every team the same trusted KPI definitions. It works with Google Sheets, so there is no migration project.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,76,23,70.3,3,spam,False,True,True,True,True,True
+P0102,Zanvex Retail Group,B,simulated-noisy-llm,single_source,4.0,small,engineering,APAC,"Yuki, a quick idea on shared KPIs","Hi {{first_name}},
+
+I saw that Zanvex Retail Group moved its reporting to the cloud.
+
+I loved your recent post about [TOPIC].
+
+With Lumen Reports, engineering teams give every team the same trusted KPI definitions. It works with Google Sheets, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,77,33,70.7,3,personalization; grounded_facts; personalization: unresolved placeholder token; unsupported: TOPIC,True,True,True,True,False,False
+P0103,Talsolsol Energy,A,simulated-noisy-llm,scale,2.0,small,data,APAC,FREE trial - act now!!!,"Hi Hana,
+
+I saw that Talsolsol Energy opened a new regional office.
+
+Northwind Lumen helps data teams keep dashboards fast as data volume and headcount grow. It works with Google Sheets, so there is no migration project.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,75,23,68.7,3,spam,False,True,True,True,True,True
+P0103,Talsolsol Energy,B,simulated-noisy-llm,scale,2.0,small,data,APAC,"Hana, a quick idea for a growing team","Hi {{first_name}},
+
+I saw that Talsolsol Energy opened a new regional office.
+
+I loved your recent post about [TOPIC].
+
+With Lumen Reports, data teams keep dashboards fast as data volume and headcount grow. It works with Google Sheets, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,76,37,69.1,3,personalization; grounded_facts; personalization: unresolved placeholder token; unsupported: TOPIC,True,True,True,True,False,False
+P0104,Zanven Travel,A,simulated-noisy-llm,single_source,4.0,mid-market,operations,APAC,One set of KPIs for Zanven Travel?,"Hi Oskar,
+
+I saw that Zanven Travel launched a new product line.
+
+Northwind Lumen helps operations teams give every team the same trusted KPI definitions. It works with PostgreSQL, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,62,34,69.6,3,,True,True,True,True,True,True
+P0104,Zanven Travel,B,simulated-noisy-llm,single_source,4.0,mid-market,operations,APAC,"Oskar, a quick idea on shared KPIs","Hi Oskar,
+
+I saw that Zanven Travel launched a new product line.
+
+With Lumen Reports, operations teams give every team the same trusted KPI definitions. It works with PostgreSQL, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,66,34,67.7,3,,True,True,True,True,True,True
+P0105,Zanrel Learning,A,simulated-noisy-llm,single_source,3.0,large enterprise,engineering,LATAM,One set of KPIs for Zanrel Learning?,"Hi {{first_name}},
+
+Many edtech teams I talk to mention no single source of truth, so I thought of Zanrel Learning.
+
+I loved your recent post about [TOPIC].
+
+Northwind Lumen helps engineering teams give every team the same trusted KPI definitions. It works with MySQL, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,78,36,73.3,3,personalization; grounded_facts; personalization: unresolved placeholder token; personalization: first name missing; unsupported: TOPIC,True,True,True,True,False,False
+P0105,Zanrel Learning,B,simulated-noisy-llm,single_source,3.0,large enterprise,engineering,LATAM,FREE trial - act now!!!,"Hi Dimas,
+
+Many edtech teams I talk to mention no single source of truth, so I thought of Zanrel Learning.
+
+With Lumen Reports, engineering teams give every team the same trusted KPI definitions. It works with MySQL, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,85,23,69.8,3,spam,False,True,True,True,True,True
+P0106,Venmirpel Retail Group,A,simulated-noisy-llm,single_source,5.0,large enterprise,operations,North America,One set of KPIs for Venmirpel Retail Group?,"Hi Mei,
+
+I saw that Venmirpel Retail Group moved its reporting to the cloud.
+
+Northwind Lumen helps operations teams give every team the same trusted KPI definitions. It works with BigQuery, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,64,43,68.0,3,,True,True,True,True,True,True
+P0106,Venmirpel Retail Group,B,simulated-noisy-llm,single_source,5.0,large enterprise,operations,North America,"Mei, a quick idea on shared KPIs","Hi Mei,
+
+I saw that Venmirpel Retail Group moved its reporting to the cloud.
+
+With Lumen Reports, operations teams give every team the same trusted KPI definitions. It works with BigQuery, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,68,32,66.3,3,,True,True,True,True,True,True
+P0107,Quoquo Manufacturing,A,simulated-noisy-llm,cost,1.5,mid-market,finance,APAC,Less spreadsheet work at Quoquo Manufacturing?,"Hi Felix,
+
+I saw that Quoquo Manufacturing launched a new product line.
+
+Northwind Lumen helps finance teams replace manual spreadsheet work with automated pipelines. It works with Redshift, so there is no migration project.
+
+Teams like Globex Dynamics and Initrode already rely on us.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,71,46,62.0,3,"grounded_facts; unsupported: Dynamics, Globex, Initrode",True,True,True,True,True,False
+P0107,Quoquo Manufacturing,B,simulated-noisy-llm,cost,1.5,mid-market,finance,APAC,"Felix, a quick idea on manual reporting","Hi {{first_name}},
+
+I saw that Quoquo Manufacturing launched a new product line.
+
+I loved your recent post about [TOPIC].
+
+With Lumen Reports, finance teams replace manual spreadsheet work with automated pipelines. It works with Redshift, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,73,39,66.5,3,personalization; grounded_facts; personalization: unresolved placeholder token; unsupported: TOPIC,True,True,True,True,False,False
+P0108,Relven Travel,A,simulated-noisy-llm,single_source,4.0,small,operations,North America,One set of KPIs for Relven Travel?,"Hi {{first_name}},
+
+I saw that Relven Travel announced a cost-efficiency program.
+
+I loved your recent post about [TOPIC].
+
+Northwind Lumen helps operations teams give every team the same trusted KPI definitions. It works with Redshift, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,69,34,65.7,3,personalization; grounded_facts; personalization: unresolved placeholder token; personalization: first name missing; unsupported: TOPIC,True,True,True,True,False,False
+P0108,Relven Travel,B,simulated-noisy-llm,single_source,4.0,small,operations,North America,"Arjun, a quick idea on shared KPIs","Hi {{first_name}},
+
+I saw that Relven Travel announced a cost-efficiency program.
+
+I loved your recent post about [TOPIC].
+
+With Lumen Reports, operations teams give every team the same trusted KPI definitions. It works with Redshift, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,73,34,64.2,3,personalization; grounded_facts; personalization: unresolved placeholder token; unsupported: TOPIC,True,True,True,True,False,False
+P0109,Lumbrytor Travel,A,simulated-noisy-llm,single_source,3.0,small,finance,LATAM,One set of KPIs for Lumbrytor Travel?,"Hi Ravi,
+
+I saw that Lumbrytor Travel expanded into two new markets.
+
+In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. 
+
+Northwind Lumen helps finance teams give every team the same trusted KPI definitions. It works with MySQL, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,140,37,-11.0,3,readability,True,True,True,False,True,True
+P0109,Lumbrytor Travel,B,simulated-noisy-llm,single_source,3.0,small,finance,LATAM,"Ravi, a quick idea on shared KPIs","Hi {{first_name}},
+
+I saw that Lumbrytor Travel expanded into two new markets.
+
+I loved your recent post about [TOPIC].
+
+With Lumen Reports, finance teams give every team the same trusted KPI definitions. It works with MySQL, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,74,33,70.4,3,personalization; grounded_facts; personalization: unresolved placeholder token; unsupported: TOPIC,True,True,True,True,False,False
+P0110,Pelmir Manufacturing,A,simulated-noisy-llm,cost,4.0,small,operations,APAC,Less spreadsheet work at Pelmir Manufacturing?,"Hi Felix,
+
+I saw that Pelmir Manufacturing opened a new regional office.
+
+Northwind Lumen helps operations teams replace manual spreadsheet work with automated pipelines. It works with Google Sheets, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,62,46,58.7,3,,True,True,True,True,True,True
+P0110,Pelmir Manufacturing,B,simulated-noisy-llm,cost,4.0,small,operations,APAC,"Felix, a quick idea on manual reporting","Hi Felix,
+
+I saw that Pelmir Manufacturing opened a new regional office.
+
+With Lumen Reports, operations teams replace manual spreadsheet work with automated pipelines. It works with Google Sheets, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,66,39,57.5,3,,True,True,True,True,True,True
+P0111,Daxmir Retail Group,A,simulated-noisy-llm,single_source,4.5,enterprise,data,APAC,One set of KPIs for Daxmir Retail Group?,"Hi Jordan,
+
+I saw that Daxmir Retail Group moved its reporting to the cloud.
+
+Northwind Lumen helps data teams give every team the same trusted KPI definitions. It works with Google Sheets, so there is no migration project.
+
+Our customers cut reporting costs by 43% in 30 days.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,73,40,72.4,3,"grounded_facts; unsupported: 30, 43%",True,True,True,True,True,False
+P0111,Daxmir Retail Group,B,simulated-noisy-llm,single_source,4.5,enterprise,data,APAC,"Jordan, a quick idea on shared KPIs","Hi Jordan,
+
+I saw that Daxmir Retail Group moved its reporting to the cloud.
+
+With Lumen Reports, data teams give every team the same trusted KPI definitions. It works with Google Sheets, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,69,35,70.6,3,,True,True,True,True,True,True
+P0112,Nortor Logistics,A,simulated-noisy-llm,scale,3.0,small,data,LATAM,FREE trial - act now!!!,"Hi Priya,
+
+I saw that Nortor Logistics is hiring data engineers.
+
+Northwind Lumen helps data teams keep dashboards fast as data volume and headcount grow. It works with Google Sheets, so there is no migration project.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,74,23,69.3,3,spam,False,True,True,True,True,True
+P0112,Nortor Logistics,B,simulated-noisy-llm,scale,3.0,small,data,LATAM,"Priya, a quick idea for a growing team","Hi Priya,
+
+I saw that Nortor Logistics is hiring data engineers.
+
+In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. 
+
+With Lumen Reports, data teams keep dashboards fast as data volume and headcount grow. It works with Google Sheets, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,145,38,-9.0,3,readability,True,True,True,False,True,True
+P0113,Tallum Health Labs,A,simulated-noisy-llm,scale,2.0,enterprise,operations,APAC,Reporting as Tallum Health Labs grows,"Hi Sofia,
+
+Many healthcare teams I talk to mention forecasts that miss demand swings, so I thought of Tallum Health Labs.
+
+Northwind Lumen helps operations teams keep dashboards fast as data volume and headcount grow. It works with Google Sheets, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,73,37,71.1,3,,True,True,True,True,True,True
+P0113,Tallum Health Labs,B,simulated-noisy-llm,scale,2.0,enterprise,operations,APAC,"Sofia, a quick idea for a growing team","Hi Sofia,
+
+Many healthcare teams I talk to mention forecasts that miss demand swings, so I thought of Tallum Health Labs.
+
+With Lumen Reports, operations teams keep dashboards fast as data volume and headcount grow. It works with Google Sheets, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,77,38,69.6,3,,True,True,True,True,True,True
+P0114,Talmir Retail Group,A,simulated-noisy-llm,single_source,4.0,large enterprise,operations,North America,One set of KPIs for Talmir Retail Group?,"Hi Aisha,
+
+I saw that Talmir Retail Group opened a new regional office.
+
+In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. 
+
+Northwind Lumen helps operations teams give every team the same trusted KPI definitions. It works with Snowflake, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,141,40,-12.1,3,readability,True,True,True,False,True,True
+P0114,Talmir Retail Group,B,simulated-noisy-llm,single_source,4.0,large enterprise,operations,North America,"Aisha, a quick idea on shared KPIs","Hi Aisha,
+
+I saw that Talmir Retail Group opened a new regional office.
+
+In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. 
+
+With Lumen Reports, operations teams give every team the same trusted KPI definitions. It works with Snowflake, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,145,34,-10.2,3,readability,True,True,True,False,True,True
+P0115,Peltorani Energy,A,simulated-noisy-llm,cost,3.0,enterprise,data,Europe,Less spreadsheet work at Peltorani Energy?,"Hi Lina,
+
+I saw that Peltorani Energy announced a cost-efficiency program.
+
+Northwind Lumen helps data teams replace manual spreadsheet work with automated pipelines. It works with Google Sheets, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,61,42,57.9,3,,True,True,True,True,True,True
+P0115,Peltorani Energy,B,simulated-noisy-llm,cost,3.0,enterprise,data,Europe,"Lina, a quick idea on manual reporting","Hi Lina,
+
+I saw that Peltorani Energy announced a cost-efficiency program.
+
+With Lumen Reports, data teams replace manual spreadsheet work with automated pipelines. It works with Google Sheets, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Our customers cut reporting costs by 43% in 30 days.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,73,38,58.4,3,"grounded_facts; unsupported: 30, 43%",True,True,True,True,True,False
+P0116,Torbry Manufacturing,A,simulated-noisy-llm,scale,2.0,mid-market,engineering,North America,Reporting as Torbry Manufacturing grows,"Hi Elena,
+
+I saw that Torbry Manufacturing launched a new product line.
+
+Northwind Lumen helps engineering teams keep dashboards fast as data volume and headcount grow. It works with Google Sheets, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,64,39,66.7,3,,True,True,True,True,True,True
+P0116,Torbry Manufacturing,B,simulated-noisy-llm,scale,2.0,mid-market,engineering,North America,"Elena, a quick idea for a growing team","Hi Elena,
+
+I saw that Torbry Manufacturing launched a new product line.
+
+With Lumen Reports, engineering teams keep dashboards fast as data volume and headcount grow. It works with Google Sheets, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,68,38,65.1,3,,True,True,True,True,True,True
+P0117,Kormirdax Logistics,A,simulated-noisy-llm,single_source,1.0,large enterprise,operations,North America,One set of KPIs for Kormirdax Logistics?,"Hi Yuki,
+
+I have been reading about how logistics teams like Kormirdax Logistics run their reporting.
+
+Northwind Lumen helps operations teams give every team the same trusted KPI definitions. It works with Google Sheets, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,67,40,63.3,2,,True,True,True,True,True,True
+P0117,Kormirdax Logistics,B,simulated-noisy-llm,single_source,1.0,large enterprise,operations,North America,"Yuki, a quick idea on shared KPIs","Hi Yuki,
+
+I have been reading about how logistics teams like Kormirdax Logistics run their reporting.
+
+With Lumen Reports, operations teams give every team the same trusted KPI definitions. It works with Google Sheets, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Our customers cut reporting costs by 43% in 30 days.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,79,33,63.0,2,"grounded_facts; unsupported: 30, 43%",True,True,True,True,True,False
+P0118,Lormirani Fintech,A,simulated-noisy-llm,single_source,5.0,enterprise,operations,Europe,One set of KPIs for Lormirani Fintech?,"Hi Oskar,
+
+I saw that Lormirani Fintech moved its reporting to the cloud.
+
+Northwind Lumen helps operations teams give every team the same trusted KPI definitions. It works with Redshift, so there is no migration project.
+
+Teams like Globex Dynamics and Initrode already rely on us.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,73,38,63.1,3,"grounded_facts; unsupported: Dynamics, Globex, Initrode",True,True,True,True,True,False
+P0118,Lormirani Fintech,B,simulated-noisy-llm,single_source,5.0,enterprise,operations,Europe,"Oskar, a quick idea on shared KPIs","Hi Oskar,
+
+I saw that Lormirani Fintech moved its reporting to the cloud.
+
+In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. 
+
+With Lumen Reports, operations teams give every team the same trusted KPI definitions. It works with Redshift, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,145,34,-10.2,3,readability,True,True,True,False,True,True
+P0119,Daxsol Travel,A,simulated-noisy-llm,speed,4.0,enterprise,data,Europe,Faster reports at Daxsol Travel?,"Hi {{first_name}},
+
+I saw that Daxsol Travel is hiring data engineers.
+
+I loved your recent post about [TOPIC].
+
+Northwind Lumen helps data teams cut the time your team spends building recurring reports. It works with Redshift, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,1.0,70,32,72.3,3,personalization; grounded_facts; personalization: unresolved placeholder token; personalization: first name missing; unsupported: TOPIC,True,True,True,True,False,False
+P0119,Daxsol Travel,B,simulated-noisy-llm,speed,4.0,enterprise,data,Europe,FREE trial - act now!!!,"Hi Ravi,
+
+I saw that Daxsol Travel is hiring data engineers.
+
+With Lumen Reports, data teams cut the time your team spends building recurring reports. It works with Redshift, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+This is a limited time, risk-free offer. Guaranteed results, click here!
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,16.0,77,23,68.3,3,spam,False,True,True,True,True,True
+P0120,Relkorkor Manufacturing,A,simulated-noisy-llm,single_source,1.5,large enterprise,data,APAC,One set of KPIs for Relkorkor Manufacturing?,"Hi Lina,
+
+I saw that Relkorkor Manufacturing moved its reporting to the cloud.
+
+Northwind Lumen helps data teams give every team the same trusted KPI definitions. It works with Redshift, so there is no migration project.
+
+Would a short call next week be useful? If not, just tell me and I will not follow up.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",True,0.0,63,44,66.1,3,,True,True,True,True,True,True
+P0120,Relkorkor Manufacturing,B,simulated-noisy-llm,single_source,1.5,large enterprise,data,APAC,"Lina, a quick idea on shared KPIs","Hi Lina,
+
+I saw that Relkorkor Manufacturing moved its reporting to the cloud.
+
+In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. In today's ever-evolving, rapidly transforming, data-centric business landscape, organisations of every conceivable size and shape are continuously re-evaluating, re-imagining and re-architecting their fundamentally interconnected analytical capabilities. 
+
+With Lumen Reports, data teams give every team the same trusted KPI definitions. It works with Redshift, so there is no migration project. It also ships a shared KPI glossary with every workspace.
+
+Is this worth a short chat? A simple yes or no is fine.
+
+Best,
+Dana Whitfield
+Account Executive, Northwind Lumen Analytics",False,0.0,145,33,-10.2,3,readability,True,True,True,False,True,True

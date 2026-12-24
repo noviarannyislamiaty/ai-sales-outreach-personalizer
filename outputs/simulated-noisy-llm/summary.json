@@ -1,0 +1,32 @@
+{
+  "provider": "simulated-noisy-llm",
+  "prospects": 120,
+  "variants_generated": 240,
+  "variant_pass_rate": 0.4125,
+  "gate_fail_counts": {
+    "spam": 34,
+    "subject_length": 0,
+    "body_length": 0,
+    "readability": 29,
+    "personalization": 37,
+    "grounded_facts": 78
+  },
+  "mailmerge_ready": 75,
+  "needs_review": 45,
+  "switched_variant": 23,
+  "ab_split_ready": {
+    "B": 34,
+    "A": 41
+  },
+  "angle_distribution": {
+    "single_source": 48,
+    "cost": 24,
+    "speed": 16,
+    "scale": 32
+  },
+  "mean_spam_score": 2.421,
+  "mean_body_words": 79.0,
+  "mean_reading_ease": 57.5,
+  "mean_personalization_depth": 2.71,
+  "unsupported_claim_variants": 78
+}

@@ -1,0 +1,32 @@
+{
+  "provider": "template",
+  "prospects": 120,
+  "variants_generated": 240,
+  "variant_pass_rate": 1.0,
+  "gate_fail_counts": {
+    "spam": 0,
+    "subject_length": 0,
+    "body_length": 0,
+    "readability": 0,
+    "personalization": 0,
+    "grounded_facts": 0
+  },
+  "mailmerge_ready": 120,
+  "needs_review": 0,
+  "switched_variant": 0,
+  "ab_split_ready": {
+    "A": 54,
+    "B": 66
+  },
+  "angle_distribution": {
+    "single_source": 48,
+    "cost": 24,
+    "speed": 16,
+    "scale": 32
+  },
+  "mean_spam_score": 0.0,
+  "mean_body_words": 65.3,
+  "mean_reading_ease": 66.3,
+  "mean_personalization_depth": 2.71,
+  "unsupported_claim_variants": 0
+}

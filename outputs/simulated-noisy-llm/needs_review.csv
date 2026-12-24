@@ -1,0 +1,46 @@
+prospect_id,email,company,reasons
+P0001,tomas.moreau@talbrysolfintech.test,Talbrysol Fintech,"A: ['grounded_facts', 'unsupported: 30, 43%'] | B: ['personalization', 'grounded_facts', 'personalization: unresolved placeholder token', 'unsupported: TOPIC']"
+P0002,noah.novak@relfentravel.test,Relfen Travel,A: ['spam'] | B: ['readability']
+P0005,kofi.brennan@venquorelfintech.test,Venquorel Fintech,"A: ['readability'] | B: ['personalization', 'grounded_facts', 'personalization: unresolved placeholder token', 'unsupported: TOPIC']"
+P0020,hana.andersen@mirsolnorlearning.test,Mirsolnor Learning,"A: ['spam'] | B: ['personalization', 'grounded_facts', 'personalization: unresolved placeholder token', 'unsupported: TOPIC']"
+P0022,dimas.reyes@norzanlogistics.test,Norzan Logistics,"A: ['personalization', 'grounded_facts', 'personalization: unresolved placeholder token', 'personalization: first name missing', 'unsupported: TOPIC'] | B: ['readability']"
+P0024,priya.ibrahim@korpelfoods.test,Korpel Foods,"A: ['grounded_facts', 'unsupported: 30, 43%'] | B: ['readability']"
+P0025,grace.nakamura@lumzanpelsoftware.test,Lumzanpel Software,"A: ['readability'] | B: ['grounded_facts', 'unsupported: Dynamics, Globex, Initrode']"
+P0030,mei.nakamura@talvexhealthlabs.test,Talvex Health Labs,A: ['spam'] | B: ['spam']
+P0031,sofia.brennan@solanitorfintech.test,Solanitor Fintech,"A: ['personalization', 'grounded_facts', 'personalization: unresolved placeholder token', 'personalization: first name missing', 'unsupported: TOPIC'] | B: ['grounded_facts', 'unsupported: 30, 43%']"
+P0033,tomas.vogel@relrellearning.test,Relrel Learning,"A: ['readability'] | B: ['personalization', 'grounded_facts', 'personalization: unresolved placeholder token', 'unsupported: TOPIC']"
+P0040,hana.wiryawan@pelquoenergy.test,Pelquo Energy,"A: ['grounded_facts', 'unsupported: Dynamics, Globex, Initrode'] | B: ['readability']"
+P0042,tomas.santoso@solnorfoods.test,Solnor Foods,"A: ['readability'] | B: ['personalization', 'grounded_facts', 'personalization: unresolved placeholder token', 'unsupported: TOPIC']"
+P0043,tomas.wiryawan@nortalfenfoods.test,Nortalfen Foods,A: ['spam'] | B: ['readability']
+P0044,lucas.brennan@brynorenergy.test,Brynor Energy,"A: ['grounded_facts', 'unsupported: Dynamics, Globex, Initrode'] | B: ['spam']"
+P0045,ravi.lindqvist@lormirmirlearning.test,Lormirmir Learning,"A: ['grounded_facts', 'unsupported: Dynamics, Globex, Initrode'] | B: ['grounded_facts', 'unsupported: 30, 43%']"
+P0047,jordan.novak@vextorfoods.test,Vextor Foods,A: ['spam'] | B: ['readability']
+P0051,priya.andersen@rellorenergy.test,Rellor Energy,"A: ['grounded_facts', 'unsupported: 30, 43%'] | B: ['spam']"
+P0060,mei.keller@solvexsollogistics.test,Solvexsol Logistics,"A: ['personalization', 'grounded_facts', 'personalization: unresolved placeholder token', 'personalization: first name missing', 'unsupported: TOPIC'] | B: ['personalization', 'grounded_facts', 'personalization: unresolved placeholder token', 'unsupported: TOPIC']"
+P0061,dimas.haddad@daxkorlearning.test,Daxkor Learning,"A: ['personalization', 'grounded_facts', 'personalization: unresolved placeholder token', 'personalization: first name missing', 'unsupported: TOPIC'] | B: ['grounded_facts', 'unsupported: 30, 43%']"
+P0062,grace.ibrahim@zandaxfintech.test,Zandax Fintech,A: ['spam'] | B: ['spam']
+P0067,mei.brennan@lorzanfintech.test,Lorzan Fintech,"A: ['spam'] | B: ['grounded_facts', 'unsupported: 30, 43%']"
+P0069,mateo.hartley@relsolhealthlabs.test,Relsol Health Labs,"A: ['readability'] | B: ['grounded_facts', 'unsupported: Dynamics, Globex, Initrode']"
+P0072,rosa.reyes@lumtaltaltravel.test,Lumtaltal Travel,"A: ['spam'] | B: ['personalization', 'grounded_facts', 'personalization: unresolved placeholder token', 'unsupported: TOPIC']"
+P0073,priya.lindqvist@solzanmirenergy.test,Solzanmir Energy,"A: ['spam'] | B: ['grounded_facts', 'unsupported: 30, 43%']"
+P0074,ravi.fischer@zanlumlogistics.test,Zanlum Logistics,"A: ['personalization', 'grounded_facts', 'personalization: unresolved placeholder token', 'personalization: first name missing', 'unsupported: TOPIC'] | B: ['spam']"
+P0077,mei.patel@lorvenfoods.test,Lorven Foods,A: ['readability'] | B: ['readability']
+P0081,ravi.andersen@anivensoftware.test,Aniven Software,"A: ['readability'] | B: ['grounded_facts', 'unsupported: 30, 43%']"
+P0084,grace.fischer@norvenretailgroup.test,Norven Retail Group,"A: ['grounded_facts', 'unsupported: 30, 43%'] | B: ['grounded_facts', 'unsupported: Dynamics, Globex, Initrode']"
+P0088,hana.novak@fenpelenergy.test,Fenpel Energy,"A: ['personalization', 'grounded_facts', 'personalization: unresolved placeholder token', 'personalization: first name missing', 'unsupported: TOPIC'] | B: ['personalization', 'grounded_facts', 'personalization: unresolved placeholder token', 'unsupported: TOPIC']"
+P0090,ravi.costa@zanvexenergy.test,Zanvex Energy,"A: ['personalization', 'grounded_facts', 'personalization: unresolved placeholder token', 'personalization: first name missing', 'unsupported: TOPIC'] | B: ['spam']"
+P0091,kofi.ibrahim@anitalnorretailgroup.test,Anitalnor Retail Group,"A: ['grounded_facts', 'unsupported: 30, 43%'] | B: ['readability']"
+P0094,lucas.fischer@vexvenretailgroup.test,Vexven Retail Group,"A: ['grounded_facts', 'unsupported: Dynamics, Globex, Initrode'] | B: ['personalization', 'grounded_facts', 'personalization: unresolved placeholder token', 'unsupported: TOPIC']"
+P0095,dimas.lindqvist@quoventravel.test,Quoven Travel,"A: ['spam'] | B: ['grounded_facts', 'unsupported: Dynamics, Globex, Initrode']"
+P0099,noah.fischer@venlumretailgroup.test,Venlum Retail Group,"A: ['spam'] | B: ['grounded_facts', 'unsupported: Dynamics, Globex, Initrode']"
+P0100,mei.okafor@lumquovexmanufacturing.test,Lumquovex Manufacturing,"A: ['spam'] | B: ['personalization', 'grounded_facts', 'personalization: unresolved placeholder token', 'unsupported: TOPIC']"
+P0102,yuki.moreau@zanvexretailgroup.test,Zanvex Retail Group,"A: ['spam'] | B: ['personalization', 'grounded_facts', 'personalization: unresolved placeholder token', 'unsupported: TOPIC']"
+P0103,hana.fischer@talsolsolenergy.test,Talsolsol Energy,"A: ['spam'] | B: ['personalization', 'grounded_facts', 'personalization: unresolved placeholder token', 'unsupported: TOPIC']"
+P0105,dimas.brennan@zanrellearning.test,Zanrel Learning,"A: ['personalization', 'grounded_facts', 'personalization: unresolved placeholder token', 'personalization: first name missing', 'unsupported: TOPIC'] | B: ['spam']"
+P0107,felix.novak@quoquomanufacturing.test,Quoquo Manufacturing,"A: ['grounded_facts', 'unsupported: Dynamics, Globex, Initrode'] | B: ['personalization', 'grounded_facts', 'personalization: unresolved placeholder token', 'unsupported: TOPIC']"
+P0108,arjun.tanaka@relventravel.test,Relven Travel,"A: ['personalization', 'grounded_facts', 'personalization: unresolved placeholder token', 'personalization: first name missing', 'unsupported: TOPIC'] | B: ['personalization', 'grounded_facts', 'personalization: unresolved placeholder token', 'unsupported: TOPIC']"
+P0109,ravi.keller@lumbrytortravel.test,Lumbrytor Travel,"A: ['readability'] | B: ['personalization', 'grounded_facts', 'personalization: unresolved placeholder token', 'unsupported: TOPIC']"
+P0112,priya.costa@nortorlogistics.test,Nortor Logistics,A: ['spam'] | B: ['readability']
+P0114,aisha.wiryawan@talmirretailgroup.test,Talmir Retail Group,A: ['readability'] | B: ['readability']
+P0118,oskar.andersen@lormiranifintech.test,Lormirani Fintech,"A: ['grounded_facts', 'unsupported: Dynamics, Globex, Initrode'] | B: ['readability']"
+P0119,ravi.novak@daxsoltravel.test,Daxsol Travel,"A: ['personalization', 'grounded_facts', 'personalization: unresolved placeholder token', 'personalization: first name missing', 'unsupported: TOPIC'] | B: ['spam']"

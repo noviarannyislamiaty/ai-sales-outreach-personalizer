@@ -1,0 +1,66 @@
+{
+  "template": {
+    "provider": "template",
+    "prospects": 120,
+    "variants_generated": 240,
+    "variant_pass_rate": 1.0,
+    "gate_fail_counts": {
+      "spam": 0,
+      "subject_length": 0,
+      "body_length": 0,
+      "readability": 0,
+      "personalization": 0,
+      "grounded_facts": 0
+    },
+    "mailmerge_ready": 120,
+    "needs_review": 0,
+    "switched_variant": 0,
+    "ab_split_ready": {
+      "A": 54,
+      "B": 66
+    },
+    "angle_distribution": {
+      "single_source": 48,
+      "cost": 24,
+      "speed": 16,
+      "scale": 32
+    },
+    "mean_spam_score": 0.0,
+    "mean_body_words": 65.3,
+    "mean_reading_ease": 66.3,
+    "mean_personalization_depth": 2.71,
+    "unsupported_claim_variants": 0
+  },
+  "simulated-noisy-llm": {
+    "provider": "simulated-noisy-llm",
+    "prospects": 120,
+    "variants_generated": 240,
+    "variant_pass_rate": 0.4125,
+    "gate_fail_counts": {
+      "spam": 34,
+      "subject_length": 0,
+      "body_length": 0,
+      "readability": 29,
+      "personalization": 37,
+      "grounded_facts": 78
+    },
+    "mailmerge_ready": 75,
+    "needs_review": 45,
+    "switched_variant": 23,
+    "ab_split_ready": {
+      "B": 34,
+      "A": 41
+    },
+    "angle_distribution": {
+      "single_source": 48,
+      "cost": 24,
+      "speed": 16,
+      "scale": 32
+    },
+    "mean_spam_score": 2.421,
+    "mean_body_words": 79.0,
+    "mean_reading_ease": 57.5,
+    "mean_personalization_depth": 2.71,
+    "unsupported_claim_variants": 78
+  }
+}
